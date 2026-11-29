@@ -24271,7 +24271,399 @@
       "transliteration": "thâeo-níi mii thaang máa-lǎai mǎi khráp",
       "category": "Asking for Directions",
       "generated_at": "2026-11-28T01:48:32.997631"
+    },
+    {
+      "english": "When it hurts, keep working.",
+      "thai": "เวลามันเจ็บ ก็ยังทำต่อ",
+      "transliteration": "WE-laa man JEB, gɔ́əng yang tam-tɔ̀ɔ",
+      "category": "Perseverance",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "Slow progress still counts, today.",
+      "thai": "ความคืบช้า ก็ยังนับได้วันนี้",
+      "transliteration": "kwaam khùep chaa, gɔ́əng yang náp dâai WAN-níi",
+      "category": "Perseverance",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "Stick with it, even imperfectly.",
+      "thai": "พยายามต่อไป แม้มันยังไม่เพอร์เฟกต์",
+      "transliteration": "pha-yaa-yaam tɔ̀ɔ pai, mæ̂-mán yang mâi PER-fekt",
+      "category": "Perseverance",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "Keep your routine, not your mood.",
+      "thai": "ทำตามรูทีน ไม่ตามอารมณ์",
+      "transliteration": "tam-tam Ruu-teen, mâi dtam aa-ram",
+      "category": "Perseverance",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "Tough moment? Breathe, then continue.",
+      "thai": "ช่วงยากๆ หายใจเข้า แล้วไปต่อ",
+      "transliteration": "chûang yâak yáa, hǎai jai kâo, lɛ́ew pai tɔ̀ɔ",
+      "category": "Perseverance",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "Don’t quit, just reset your plan.",
+      "thai": "อย่าพึ่งยอมแพ้ แค่ปรับแผนใหม่",
+      "transliteration": "yàa phà̂ng yom-pâae, khâe pràp phaen mài",
+      "category": "Perseverance",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "Make it through this hour.",
+      "thai": "ผ่านไปให้ได้ แค่ชั่วโมงนี้ก่อน",
+      "transliteration": "phâan pai hâi dâai, khâe chûa-mong níi gɔ̀ɔn",
+      "category": "Perseverance",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "I feel overwhelmed, but I’m trying.",
+      "thai": "ฉันรู้สึกท่วมท้น แต่กำลังพยายามอยู่",
+      "transliteration": "chan RU:suk thuum THON, dtae GAM-lang phayaayam yuu",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "My heart is racing right now.",
+      "thai": "ตอนนี้หัวใจฉันเต้นเร็วมากเลย",
+      "transliteration": "dtaaw-níi huua jai chan dten REo-mak loie-y",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "I’m quietly frustrated, not angry.",
+      "thai": "ฉันงงงวยนิดหน่อย แต่ไม่โกรธ",
+      "transliteration": "chan NGONG-wai nít-naauy, dtae mâi GROT",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "I feel hopeful, even if unsure.",
+      "thai": "ฉันยังรู้สึกหวังอยู่ แม้จะไม่แน่ใจ",
+      "transliteration": "chan yang RU:suk wǎng yùu, mâae jà mai nâe jai",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "I’m taking this day one step.",
+      "thai": "ฉันจะค่อยๆ ผ่านวันนี้ไปทีละก้าว",
+      "transliteration": "chan ja khoi khoi phaan wan-níi bpai thii-la Gâao",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "I feel numb, like nothing lands.",
+      "thai": "ฉันรู้สึกชา เหมือนไม่มีอะไรเข้าถึง",
+      "transliteration": "chan RU:suk chaa, mʉʉan mâi mii a-rai kâo-thʉʉng",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "I’m feeling embarrassed, but it passes.",
+      "thai": "ฉันเขินนิดหน่อย เดี๋ยวมันก็ผ่านไป",
+      "transliteration": "chan khəIn nít-naauy, dîea-w-man gâaw phaan bpai",
+      "category": "Feelings & Emotions",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "I feel lucky to be yours,",
+      "thai": "ฉันรู้สึกโชคดีที่ได้เป็นของคุณ",
+      "transliteration": "chan ROO-suek CHOhk-DEE THîi DÂI bpen KHONG khun",
+      "category": "Love",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "Your voice calms me down fast",
+      "thai": "เสียงของคุณทำให้ฉันใจเย็นลงเร็วมาก",
+      "transliteration": "SIANG KHONG khun THAM ĥai chan jai-yen long reôa maak",
+      "category": "Love",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "I want to build memories with you",
+      "thai": "ฉันอยากสร้างความทรงจำไปกับคุณ",
+      "transliteration": "chan yâak SÂang KHWAAM song-jam bpai gap khun",
+      "category": "Love",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "Come closer, I want you here",
+      "thai": "เข้ามาใกล้ๆ นะ ฉันอยากให้คุณอยู่ตรงนี้",
+      "transliteration": "khâo-maa glai glai nâ, chan yâak ĥai khun yoo dtrong nii",
+      "category": "Love",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "I notice everything you do",
+      "thai": "ฉันสังเกตเห็นทุกอย่างที่คุณทำ",
+      "transliteration": "chan sang-gêht hen thúk yâang thîi khun tham",
+      "category": "Love",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "Let me take care of you tonight",
+      "thai": "คืนนี้ให้ฉันดูแลคุณนะ",
+      "transliteration": "khuun-nîi ĥai chan duu-lae khun nâ",
+      "category": "Love",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "I’m proud of us, seriously",
+      "thai": "ฉันภูมิใจในเรานะ จริงๆ",
+      "transliteration": "chan phum-jai nai rao nâ, jing jing",
+      "category": "Love",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "Question assumptions, then choose wisely",
+      "thai": "ตั้งคำถามกับความเชื่อก่อนตัดสินใจ",
+      "transliteration": "ตั้งคำถามกับความเชื่อก่อน ตัดสินใจ",
+      "category": "Wisdom",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "Let pain teach, not rule",
+      "thai": "ใช้ความเจ็บปวดเป็นครู ไม่ใช่เจ้านาย",
+      "transliteration": "ใช้ความเจ็บปวดเป็นครู ไม่ใช่เจ้านาย",
+      "category": "Wisdom",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "Speak gently, even in conflict",
+      "thai": "พูดอย่างอ่อนโยน แม้ในเวลาขัดแย้ง",
+      "transliteration": "พูดอย่าง อ่อนโยน แม้ในเวลา ขัดแย้ง",
+      "category": "Wisdom",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "Choose clarity over being right",
+      "thai": "เลือกความชัดเจน มากกว่าชนะคำพูด",
+      "transliteration": "เลือกความชัดเจน มากกว่าชนะคำพูด",
+      "category": "Wisdom",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "Make room for forgiveness",
+      "thai": "เปิดพื้นที่ให้การให้อภัย",
+      "transliteration": "เปิดพื้นที่ให้ การให้อภัย",
+      "category": "Wisdom",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "Protect your attention like gold",
+      "thai": "ปกป้องความตั้งใจของตัวเองเหมือนทองคำ",
+      "transliteration": "ปกป้องความตั้งใจของตัวเอง เหมือนทองคำ",
+      "category": "Wisdom",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "Learn skills, not just information",
+      "thai": "ฝึกทักษะควบคู่กับความรู้",
+      "transliteration": "ฝึกทักษะควบคู่กับ ความรู้",
+      "category": "Wisdom",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "I like the idea, let's try.",
+      "thai": "ฉันชอบไอเดียนะ ลองทำดูเถอะ",
+      "transliteration": "chǎn chอบ ai-dee-naa lɔng tam duu thə́ʔ",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "Good point, but I'm not convinced.",
+      "thai": "พูดมาดีเลย แต่ยังไม่มั่นใจ",
+      "transliteration": "phûut maa dii looei dtàe yang mâi man-jai",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "I’m with you on that point.",
+      "thai": "ฉันเห็นด้วยในประเด็นนั้นนะ",
+      "transliteration": "chǎn hěn duai nai prà-deen nán ná",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "That sounds fair, though I doubt it.",
+      "thai": "ฟังดูยุติธรรมอยู่นะ แต่ฉันยังสงสัย",
+      "transliteration": "fang duu yùt-thí-tham yùu ná dtàe chǎn yang sǒng-sǎi",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "I agree, but not in this way.",
+      "thai": "เห็นด้วยนะ แต่ไม่ใช่แบบนี้",
+      "transliteration": "hěn duai ná dtàe mâi châi bàep níi",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "I can't get behind that decision.",
+      "thai": "ฉันไม่เห็นด้วยกับการตัดสินใจนั้น",
+      "transliteration": "chǎn mâi hěn duai gàp gaan tàt-sin-jai nán",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "Honestly, I think it will backfire.",
+      "thai": "พูดตรงๆ ฉันคิดว่ามันจะย้อนกลับมาทำร้ายเรา",
+      "transliteration": "phûut dtòng-dtng chǎn khít wâa man jà yáawn glàp maa tham-ráai rao",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "Are we meeting for real tonight?",
+      "thai": "เราออกเดทกันจริงๆคืนนี้ได้ไหม",
+      "transliteration": "rao ok-det kan jing jing khuen ni dai mai",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "What are you looking for in love?",
+      "thai": "คุณกำลังมองหาความรักแบบไหน",
+      "transliteration": "khun kamlang mong ha khwam rak baep nai",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "I love your vibe, not just looks.",
+      "thai": "ฉันชอบบรรยากาศของคุณมากกว่าแค่หน้าตา",
+      "transliteration": "chan chop ban bakat khong khun mak kwa kae na-ta",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "Can I kiss you, gently, later?",
+      "thai": "ขอจูบคุณได้ไหม แบบเบาๆหลังจากนี้",
+      "transliteration": "khø juup khun dai mai baep bao bao lang jak ni",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "Tell me, what makes you feel safe?",
+      "thai": "อะไรทำให้คุณรู้สึกปลอดภัย",
+      "transliteration": "ari tam hai khun ruuk sik bplòt pai",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "I get butterflies when you text.",
+      "thai": "ฉันตื่นเต้นทุกครั้งเวลาคุณทักมา",
+      "transliteration": "chan tin ten thuk khrang wela khun thak ma",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "Should we choose a place together?",
+      "thai": "เราช่วยกันเลือกที่ไปเดทกันไหม",
+      "transliteration": "rao chuay kan lueak thi pai det kan mai",
+      "category": "Dating & Romance",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "Even workload, no runaway days.",
+      "thai": "งานต้องพอดี ไม่ไหลยาวเกินไป",
+      "transliteration": "ngaan dt̂awng phøɔ dıi, mâi fài láao gern bpai",
+      "category": "Balance",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "Tune effort to what you can.",
+      "thai": "ปรับความพยายามให้พอดีกับกำลัง",
+      "transliteration": "bpràp kwaam pha-yaa-yaam hâi phɔɔ dıi gàp gam-laang",
+      "category": "Balance",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "Add structure, but keep it kind.",
+      "thai": "จัดระบบให้ชัด แต่ใจต้องอ่อนโยน",
+      "transliteration": "jàt bprà-bòp hâi chàt, dtàe jai dt̂awng àɔn-yoɔn",
+      "category": "Balance",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "Let priorities breathe, not crowd.",
+      "thai": "ให้ความสำคัญมีพื้นที่หายใจ",
+      "transliteration": "hây kwaam sǎm-khan mii phื้น-thîi hăai-jai",
+      "category": "Balance",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "Pause before you say yes.",
+      "thai": "หยุดคิดก่อนตอบรับทุกครั้ง",
+      "transliteration": "yùt khít gòn dtàawp ráp thúk khhráng",
+      "category": "Balance",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "Balance calm thinking with action.",
+      "thai": "ใจนิ่งก่อน แล้วค่อยลงมือ",
+      "transliteration": "jai nîng gòn, lɛ́ew khâwy lǒng-mʉʉ",
+      "category": "Balance",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "Keep one goal for today.",
+      "thai": "เลือกเป้าหมายเดียวพอสำหรับวันนี้",
+      "transliteration": "lʉ̂ak bpâo măai diiao phɔ̌ɔ sǎm-ràp wan-níi",
+      "category": "Balance",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "Call 1669, I need help fast.",
+      "thai": "โทร 1669 ได้ไหม ฉันต้องการความช่วยเหลือด่วน",
+      "transliteration": "Tho RO 1669 DID-mai, chan tong-kaan kwaam-chuai-lia duan",
+      "category": "Emergency & Health",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "Is there an ambulance nearby?",
+      "thai": "มีรถพยาบาลอยู่ใกล้ไหม",
+      "transliteration": "Mii rot-pa-ya-baan yoo glai mai",
+      "category": "Emergency & Health",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "I’m having a panic attack, help me.",
+      "thai": "ฉันกำลังตื่นตระหนก ช่วยฉันด้วย",
+      "transliteration": "Chan gam-lang tuen tra-nok chuai chan duai",
+      "category": "Emergency & Health",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "My stomach cramps are getting worse.",
+      "thai": "ท้องฉันบิดเกร็งมากขึ้นเรื่อยๆ",
+      "transliteration": "Thong chan bit-greng maak keun reuay reuay",
+      "category": "Emergency & Health",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "I might have food poisoning, please.",
+      "thai": "ฉันอาจจะอาหารเป็นพิษ ช่วยหน่อยได้ไหม",
+      "transliteration": "Chan aat ja aa-haan bpen pit, chuai noi dai mai",
+      "category": "Emergency & Health",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "I’m vomiting, where do I sit?",
+      "thai": "ฉันกำลังอาเจียน ฉันไปนั่งตรงไหน",
+      "transliteration": "Chan gam-lang aa-jiian, chan bpai nang dtroh-nai",
+      "category": "Emergency & Health",
+      "generated_at": "2026-11-29T00:15:45.221651"
+    },
+    {
+      "english": "I swallowed gum and I feel stuck.",
+      "thai": "ฉันกลืนหมากฝรั่งแล้วรู้สึกติดคอ",
+      "transliteration": "Chan gluuen maa-gak-farang laeo ruu-suek dtit kor",
+      "category": "Emergency & Health",
+      "generated_at": "2026-11-29T00:15:45.221651"
     }
   ],
-  "last_updated": "2026-11-28T01:48:32.997631"
+  "last_updated": "2026-11-29T00:15:45.221651"
 }

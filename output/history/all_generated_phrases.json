@@ -25055,7 +25055,399 @@
       "transliteration": "dɔ̀k-MAI phuak-níʔ sʉ̂ue KWAAM-MAI a-RAI",
       "category": "Cultural Traditions",
       "generated_at": "2026-11-30T01:06:43.883323"
+    },
+    {
+      "english": "I celebrate small wins without guilt.",
+      "thai": "ฉันฉลองความสำเร็จเล็กๆ โดยไม่รู้สึกผิด",
+      "transliteration": "Chan CHALONG khwam samret lek lek doy mai rusuek phit",
+      "category": "Happiness",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "I thank myself for trying today.",
+      "thai": "ฉันขอบคุณตัวเองที่พยายามวันนี้",
+      "transliteration": "Chan KHOP khun tua eng thi PHAYA YAM wan-ni",
+      "category": "Happiness",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "I make room for rest now.",
+      "thai": "ฉันจัดที่ว่างให้การพักผ่อนตอนนี้",
+      "transliteration": "Chan jat thi wang hai kan PHAK pha n ton-ni",
+      "category": "Happiness",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "Soft music, clear thoughts, better mood.",
+      "thai": "เพลงเบาๆ ใจเบาๆ อารมณ์ดีขึ้น",
+      "transliteration": "Phleng bao bao chai bao bao a-ra-mom dee kheun",
+      "category": "Happiness",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "I choose kindness in my tone.",
+      "thai": "ฉันเลือกความใจดีด้วยน้ำเสียงของฉัน",
+      "transliteration": "Chan LUEAK khwaam jai dee duay nam siang khong chan",
+      "category": "Happiness",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "I let gratitude interrupt my worries.",
+      "thai": "ฉันให้ความกตัญญูขัดจังหวะความกังวล",
+      "transliteration": "Chan hai khwam ga-tan-yuu khat jang-wa khwaam kang-won",
+      "category": "Happiness",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "I speak slowly, and I feel safer.",
+      "thai": "ฉันพูดช้าลง แล้วฉันรู้สึกปลอดภัยขึ้น",
+      "transliteration": "Chan phuut chaa long, laew chan ruuk sưuk bplaat phai kheun",
+      "category": "Happiness",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "Make a plan, then start small",
+      "thai": "วางแผนก่อนนะแล้วค่อยเริ่มทีละนิด",
+      "transliteration": "WANG phaen kòn náe lƐ́w kɔ̀i rêrm tʰi-laʔ nít",
+      "category": "Success",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "Momentum beats waiting for motivation",
+      "thai": "ลงมือเดี๋ยวนี้, แรงส่งจะมาเอง",
+      "transliteration": "Lɔng mʉʉ dîe-w níi, raeng sòng cà maa เ-əng",
+      "category": "Success",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "Choose progress over busywork",
+      "thai": "เลือกความก้าวหน้าไม่ใช่งานยุ่งๆที่ไม่พาไปไหน",
+      "transliteration": "Lʉ̂ak kwaam kâo-nâa mây châi ngan yûng yûng tʰîi mâi pha pai nǎi",
+      "category": "Success",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "Own your process, not just results",
+      "thai": "ภูมิใจกับกระบวนการของตัวเองด้วยนะ",
+      "transliteration": "Phuum jai kàp grà-bûan gaan kɔ̌ɔng tua ēng dûay ná",
+      "category": "Success",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "Say yes to the next right step",
+      "thai": "บอกตัวเองว่าใช่, ก้าวต่อไปคืออะไร",
+      "transliteration": "Bɔ̀ɔk tua ēng wâa châi, gâao tɔ̀ɔ pai khʉʉ a-rai",
+      "category": "Success",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "Track wins, even tiny ones count",
+      "thai": "จดบันทึกชัยชนะเล็กๆก็ถือว่ายังไงก็สำเร็จ",
+      "transliteration": "Jòt ban-thʉ́ʉk chai-chanáa lék lék gɔ́ khʉ̌ʉ thʉ́ʉ wâa jang ngai gɔ́ sǎm-rèt",
+      "category": "Success",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "Turn mistakes into useful lessons",
+      "thai": "พลาดแล้วรีวิว ให้มันกลายเป็นบทเรียน",
+      "transliteration": "PhLàat lɛ́w ri-wiu, hâi man klaai pen bòot riian",
+      "category": "Success",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "What’s your bestseller this morning?",
+      "thai": "วันนี้เมนูขายดีที่สุดคืออะไร",
+      "transliteration": "wan-nii me-nuu khaa y-dii thii su-d kʰʉʉ a-rai",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "Do you have vegan pastry options?",
+      "thai": "มีเบเกอรี่แบบวีแกนไหม",
+      "transliteration": "mii be-kə-rîi baɛb wii-gaan mǎi",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "Can I see the bakery display?",
+      "thai": "ขอดูเคาน์เตอร์เบเกอรี่หน่อยได้ไหม",
+      "transliteration": "kʰǒr duu khau-n-dəə be-kə-rîi nòi dai mǎi",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "Is the croissant flaky and buttery?",
+      "thai": "ครัวซองต์กรอบนอกนุ่มในไหม",
+      "transliteration": "khruua-zong kà-ròp nòk nôm nai mǎi",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "I’ll take a slice, not the whole cake.",
+      "thai": "ขอเป็นชิ้นค่ะ ไม่เอาทั้งก้อน",
+      "transliteration": "khǒ bpen chín kʰâ, mâi au thang kɔ́ɔn",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "Which pastry tastes best warm?",
+      "thai": "ขนมชิ้นไหนอร่อยที่สุดตอนอุ่น",
+      "transliteration": "kʰa-nǒm chín nǎi a-ròi thii sùt d dtaawn un",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "Can I get coffee and dessert together?",
+      "thai": "ขอทั้งกาแฟและของหวานด้วยได้ไหม",
+      "transliteration": "khǒ thâng gaa-fae lae khǎawng wǎan dûay dai mǎi",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "I can handle one hard thing",
+      "thai": "ฉันทำเรื่องยากแค่อย่างเดียวไหว",
+      "transliteration": "Chan tham reūang yāk khæ̀aw yāang dii nai wai",
+      "category": "Motivation",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "Choose consistency, not a mood",
+      "thai": "เลือกความสม่ำเสมอ ไม่ใช่อารมณ์",
+      "transliteration": "Lưak khwaam somam sǭmmō̜, mâi châi ʔaarom",
+      "category": "Motivation",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "Make the call, even shaky",
+      "thai": "โทรออกไปก่อน แม้มือยังสั่น",
+      "transliteration": "Thoo ròk bpai gòn, mâe mʉʉ̌a yang sān",
+      "category": "Motivation",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "I show up to learn, not impress",
+      "thai": "ฉันมาเพื่อเรียน ไม่ใช่เพื่อให้ใครประทับใจ",
+      "transliteration": "Chan maa phʉ̂a riian, mâi châi phʉ̂a hâi khrai prà-tháp jai",
+      "category": "Motivation",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "Small steps still count as winning",
+      "thai": "ก้าวเล็กก็ชนะได้เหมือนกัน",
+      "transliteration": "Kâao lék gôr chaná dâi mʉ̌ea gan",
+      "category": "Motivation",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "Today I act, tomorrow can’t resist",
+      "thai": "วันนี้ฉันลงมือพรุ่งนี้จะตามมาเอง",
+      "transliteration": "Wan-níi chan long-mʉʉ phûng-rûng jà dtaam maa ʔēng",
+      "category": "Motivation",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "I trust effort more than feelings",
+      "thai": "ฉันเชื่อแรงพยายามมากกว่าความรู้สึก",
+      "transliteration": "Chan chʉa raeng pha-yaa yǎam mâak kwàa khwaam rúusʉ̀ek",
+      "category": "Motivation",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "I sip water, then check my calendar.",
+      "thai": "ฉันจิบน้ำก่อน แล้วดูปฏิทิน",
+      "transliteration": "chǎn jip náam k̀h̀xn láew duu pàt-ti-nǐn",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "I take my time in the bathroom.",
+      "thai": "ฉันใช้เวลาช้าๆ ในห้องน้ำ",
+      "transliteration": "chǎn chái wê-la chá chá nai ĥông náam",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "I tidy my desk for five minutes.",
+      "thai": "ฉันจัดโต๊ะทำงานสักห้านาที",
+      "transliteration": "chǎn jàt tóʔ táam-ngaan sák hâa naa-thii",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "I choose one priority for today.",
+      "thai": "ฉันเลือกเรื่องสำคัญหนึ่งอย่างสำหรับวันนี้",
+      "transliteration": "chǎn l̂uueak rʉ̂ang sǎm-kǎn nʉ̀ng yàang sàm-ràp wan-níi",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "I open my laptop and get going.",
+      "thai": "ฉันเปิดโน้ตบุ๊กแล้วเริ่มเลย",
+      "transliteration": "chǎn bpèidt nô̂t-búk láeo rerm loei",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "I stand up, then walk to reset.",
+      "thai": "ฉันลุกขึ้นแล้วเดินไปรีเซ็ตสักพัก",
+      "transliteration": "chǎn lúk khêun láew doen pai rì-sèt sàk phák",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "At lunch, I eat slowly, no rush.",
+      "thai": "ตอนพักกลางวัน ฉันกินช้าๆ ไม่รีบ",
+      "transliteration": "dtaawn phák glaang wan chǎn gin chá chá mâi riip",
+      "category": "Daily Routine",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "Let’s confirm details before committing.",
+      "thai": "ขอรายละเอียดก่อนค่อยตัดสินใจนะ",
+      "transliteration": "khor raylaetan kǭn khôi tat sin jai na",
+      "category": "Making Plans",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "Can we make a plan that fits me?",
+      "thai": "ขอแผนที่เข้ากับเวลาฉันหน่อยได้ไหม",
+      "transliteration": "khor phaen thî khâo kap wela chăn nòi dâi mǎi",
+      "category": "Making Plans",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "Give me two options, I’ll choose.",
+      "thai": "ขอแค่สองทางเลือก เดี๋ยวฉันเลือกเอง",
+      "transliteration": "khor khâe sǎo thang lưak dìao chăn lưak eng",
+      "category": "Making Plans",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "Let’s set a check-in tomorrow morning.",
+      "thai": "พรุ่งนี้เช้ามีเช็กอินกันหน่อยนะ",
+      "transliteration": "phrûng níi cháo mii chèk-in gan nòi na",
+      "category": "Making Plans",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "I’ll send updates if plans change.",
+      "thai": "ถ้ามีอะไรเปลี่ยน ฉันจะอัปเดตให้ทันที",
+      "transliteration": "thâa mii arai plìan chăn jà a p dèet hâi thăn thii",
+      "category": "Making Plans",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "I want it simple, no extra stops.",
+      "thai": "เอาแบบง่ายๆ ไม่ต้องแวะหลายที่",
+      "transliteration": "ao baep ngâai ngâai mâi dtông wâe laai thî",
+      "category": "Making Plans",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "Are we meeting, or just talking plans?",
+      "thai": "เราจะนัดเจอกันไหม หรือคุยแค่แผน",
+      "transliteration": "rao jà nát jor gan mái rưa khui khâe phaen",
+      "category": "Making Plans",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "I’ll take a slower turn with you",
+      "thai": "ฉันจะค่อยๆ ไปด้วยกันกับเธอ",
+      "transliteration": "chan jà khòi khòi bpai dûai gan gàp thoe",
+      "category": "Kindness",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "You don’t have to explain everything",
+      "thai": "เธอไม่จำเป็นต้องอธิบายทุกอย่าง",
+      "transliteration": "thoe mâi jam bpen dtông athí-baai túk yàang",
+      "category": "Kindness",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "Let’s cool down before we talk",
+      "thai": "ค่อยๆ ใจเย็นก่อนค่อยคุยกันนะ",
+      "transliteration": "khòi khòi jai yen gòn khòi kui gan ná",
+      "category": "Kindness",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "I’ll be gentle, even if I disagree",
+      "thai": "ฉันจะอ่อนโยนแม้เราจะไม่เหมือนกัน",
+      "transliteration": "chan jà òn-yoo-n mâe rao jà mâi mừuean gan",
+      "category": "Kindness",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "I’m not rushing your feelings",
+      "thai": "ฉันไม่เร่งความรู้สึกเธอหรอกนะ",
+      "transliteration": "chan mâi rông khwaam rúusèuk thoe h ròk ná",
+      "category": "Kindness",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "I’ll listen, then ask one question",
+      "thai": "ฉันจะฟังแล้วค่อยถามแค่ข้อเดียว",
+      "transliteration": "chan jà fang láew khòi thǎam khâe khɔ̂ɔ diao",
+      "category": "Kindness",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "If you need help, just say so",
+      "thai": "ถ้าเธออยากให้ช่วย บอกได้เลยนะ",
+      "transliteration": "thâa thoe yàak hâi chûai bɔ̀ɔk dâi loei ná",
+      "category": "Kindness",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "I can wait, no problem.",
+      "thai": "ได้เลย รอได้ ไม่มีปัญหา",
+      "transliteration": "dâi loei ror dâi mâi bpan-hǎa",
+      "category": "Patience",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "Take your time, I’ll be here.",
+      "thai": "ค่อยๆ ทำได้เลย ฉันยังอยู่ตรงนี้",
+      "transliteration": "khôi-khôi tham dâi loei chǎn yang yù dtrong-níi",
+      "category": "Patience",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "I breathe, then let it be.",
+      "thai": "หายใจเข้า แล้วปล่อยให้มันเป็นไป",
+      "transliteration": "haai-jai khâo r̂ueang plɔ̀i hâi man bpen pai",
+      "category": "Patience",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "Slow response is still progress.",
+      "thai": "ตอบช้าก็ยังคือความก้าวหน้า",
+      "transliteration": "tɔ̂p chá kə yang keu khwaam gâao-nâa",
+      "category": "Patience",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "I won’t rush, I’ll do it right.",
+      "thai": "ไม่ต้องรีบ ทำให้ถูกต้องก่อน",
+      "transliteration": "mâi dtông riip tham hâi thùuk-dtông gàwn",
+      "category": "Patience",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "I pause, then choose kindness.",
+      "thai": "หยุดก่อน แล้วเลือกความใจดี",
+      "transliteration": "yùt gàwn lɛ́u lʉ̂uak khwaam-jai-dii",
+      "category": "Patience",
+      "generated_at": "2026-12-01T08:59:38.105537"
+    },
+    {
+      "english": "Calm hands, calm answers.",
+      "thai": "มือใจเย็น คำตอบก็ชัด",
+      "transliteration": "mʉʉ thײַi-en kham-dtɔ̀p gôr chát",
+      "category": "Patience",
+      "generated_at": "2026-12-01T08:59:38.105537"
     }
   ],
-  "last_updated": "2026-11-30T01:06:43.883323"
+  "last_updated": "2026-12-01T08:59:38.105537"
 }

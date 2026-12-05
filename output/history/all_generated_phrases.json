@@ -26231,7 +26231,399 @@
       "transliteration": "chan ráp kham dtìt chʰǐm dai dōi mâi dʉ̀n dtʉ̂en dtrà-nàk",
       "category": "Confidence",
       "generated_at": "2026-12-03T20:07:18.886772"
+    },
+    {
+      "english": "I’ll tell the truth in my tone",
+      "thai": "ฉันจะพูดความจริง ด้วยน้ำเสียงของฉัน",
+      "transliteration": "chan jà phûut khwaam jring dùay nám sǐiang khǎawng chan",
+      "category": "Courage",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "I can pause, then respond honestly",
+      "thai": "ฉันหยุดคิดแป๊บหนึ่ง แล้วตอบอย่างซื่อสัตย์",
+      "transliteration": "chan yùt khít pàep nʉ̀ng, lɛ́w tòk yàang sʉ̀aw sàt",
+      "category": "Courage",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "I’ll ask again, calmly and clearly",
+      "thai": "ฉันจะถามอีกครั้ง ด้วยความสงบและชัดเจน",
+      "transliteration": "chan jà thǎam ìik khráng, dûay khwaam sǒngòp lɛ́a chát djeen",
+      "category": "Courage",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "I won’t ghost, I’ll message you",
+      "thai": "ฉันจะไม่หายไปเฉยๆ เดี๋ยวฉันส่งข้อความนะ",
+      "transliteration": "chan jà mâi hǎai bpai chooei-ei, dè̌aw chan sòng khàaw khwaam nà",
+      "category": "Courage",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "I’ll admit when I’m wrong",
+      "thai": "ฉันจะยอมรับว่าฉันผิด",
+      "transliteration": "chan jà yom ráp wâa chan phìt",
+      "category": "Courage",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "I’ll speak up, even if I shake",
+      "thai": "ฉันจะพูดออกไป แม้มือจะสั่น",
+      "transliteration": "chan jà phûut òok bpai, mâae mʉʉa jà sàn",
+      "category": "Courage",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "I’ll set the timer and start",
+      "thai": "ฉันตั้งเวลาสั้นๆ แล้วเริ่มเลย",
+      "transliteration": "chan dtâng wé la sǎn-sǎn, lɛ́w roerm ləəuy",
+      "category": "Courage",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "Can I help with dinner tonight?",
+      "thai": "ช่วยทำอาหารเย็นคืนนี้ได้ไหม",
+      "transliteration": "Chûay tham aa-han yen khuen niid dâi mái",
+      "category": "Family & Home",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "I woke up the baby, sorry.",
+      "thai": "ฉันเผลอปลุกลูกนะ ขอโทษ",
+      "transliteration": "Chán phə lə puk lûuk ná, khǎaw-thôot",
+      "category": "Family & Home",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "Mom, can you teach me this?",
+      "thai": "แม่ ช่วยสอนฉันหน่อยได้ไหม",
+      "transliteration": "Mae, chûay sǎawn chǎn nɔ̀i dâi mái",
+      "category": "Family & Home",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "Dad, do we have clean towels?",
+      "thai": "พ่อ มีผ้าเช็ดตัวสะอาดไหม",
+      "transliteration": "Phôr, mii phâa chèt tua sàa-at mái",
+      "category": "Family & Home",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "Let me set the laundry basket.",
+      "thai": "เดี๋ยวฉันจัดตะกร้าซักผ้าให้",
+      "transliteration": "Dîao chǎn jàt tà-khráa sák-pháa hâi",
+      "category": "Family & Home",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "Grandma, eat something, please.",
+      "thai": "คุณย่า กินอะไรหน่อยนะ",
+      "transliteration": "Khun-yàa, gin a-rai nɔ̀i ná",
+      "category": "Family & Home",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "We need more light in here.",
+      "thai": "เราต้องเปิดไฟเพิ่มนะ",
+      "transliteration": "Rao t̂xng bpèrt fai phîem ná",
+      "category": "Family & Home",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "Hope shows up, then I soften.",
+      "thai": "ความหวังมาแล้วใจฉันก็ผ่อนลง",
+      "transliteration": "Khwaam huang maa laeo jai chan gor phon long",
+      "category": "Hope",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "I hope anyway, even on rough days.",
+      "thai": "ฉันยังหวังอยู่ แม้วันที่มันยาก",
+      "transliteration": "Chan yang huang yoo mae wan tee man yาก",
+      "category": "Hope",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "I water hope with tiny actions.",
+      "thai": "ฉันรดน้ำความหวังด้วยการลงมือเล็กๆ",
+      "transliteration": "Chan rot nam khwaam huang duay gaan long mue lek lek",
+      "category": "Hope",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "Hope is my next step, not a promise.",
+      "thai": "ความหวังคือก้าวถัดไป ไม่ใช่คำสัญญา",
+      "transliteration": "Khwaam huang khue gwaa thad pai mai chai kham sanyaa",
+      "category": "Hope",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "When I wobble, hope steadies me.",
+      "thai": "พอฉันเอนไป ความหวังก็ทำให้มั่นคง",
+      "transliteration": "Pho chan ai pai khwaam huang gor tam hai man khong",
+      "category": "Hope",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "I let hope ride with me.",
+      "thai": "ฉันให้ความหวังไปด้วย",
+      "transliteration": "Chan hai khwaam huang bpai duay",
+      "category": "Hope",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "Hope makes room for new choices.",
+      "thai": "ความหวังเปิดที่ให้ตัวเลือกใหม่",
+      "transliteration": "Khwaam huang bpeet thee hai dtua leuak mai",
+      "category": "Hope",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "For real, that surprised me.",
+      "thai": "จริงเหรอ แบบนั้นเลยเหรอ",
+      "transliteration": "JING HER-ROR, BAEB-NAN LOEI HER-ROR",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "You always say that, huh.",
+      "thai": "พูดแบบนี้ทุกทีเลยนะ",
+      "transliteration": "PHUUT BAEB-NI THUK-TEE LOEI NA",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "Don’t play me, for real.",
+      "thai": "อย่ามาหลอกกันเลยนะ",
+      "transliteration": "YAA MAA L OOK-KAN LOEI NA",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "My bad, I forgot, sorry.",
+      "thai": "ขอโทษนะ ลืมไปแล้ว",
+      "transliteration": "KHO-TOHT NA, LUEM PAI LAE-W",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "I’m not pressed, it’s fine.",
+      "thai": "ไม่เป็นไร เดี๋ยวมันก็โอเค",
+      "transliteration": "MÂI Bpen RAI, DI AOU-MAN GO-OKE",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "That’s not even close, bro.",
+      "thai": "อันนั้นมันไม่ใช่เลย",
+      "transliteration": "AN-NAN MAN MÂI CHAI LOEI",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "Keep your money, I’m good.",
+      "thai": "ไม่ต้องแล้ว ฉันโอเคแล้ว",
+      "transliteration": "MÂI DTOHNG LÆW, CHAN OO-KE LÆW",
+      "category": "Common Native Slang",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "I want to do this for meaning.",
+      "thai": "ฉันอยากทำสิ่งนี้เพื่อความหมาย",
+      "transliteration": "Chan yaak tham sing ni phua khwaam-may",
+      "category": "Purpose",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "What are you trying to solve?",
+      "thai": "คุณกำลังพยายามจะแก้อะไร",
+      "transliteration": "Khun kam-lang phaya-yam ja kae a-rai",
+      "category": "Purpose",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "Let’s clarify the real intention first.",
+      "thai": "ช่วยทำให้ชัดก่อนนะ ว่าคุณตั้งใจอะไร",
+      "transliteration": "Chuai tham hai chat kon na wa khun dtang-jai a-rai",
+      "category": "Purpose",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "I’m here to move one step forward.",
+      "thai": "ฉันมาที่นี่เพื่อก้าวไปข้างหน้าอีกก้าวหนึ่ง",
+      "transliteration": "Chan maa thii ni phua gao pai khaang-naa eek gao neung",
+      "category": "Purpose",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "I need a purpose that fits today.",
+      "thai": "ฉันต้องการจุดมุ่งหมายที่เข้ากับวันนี้",
+      "transliteration": "Chan dtông-gaan joot-mut-thaai thii kâo-gup wan-níi",
+      "category": "Purpose",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "This is about protecting what matters.",
+      "thai": "นี่คือการปกป้องสิ่งที่สำคัญ",
+      "transliteration": "Nii khue gaan bpohk-bóng sing thii sam-khan",
+      "category": "Purpose",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "I want to make the effort count.",
+      "thai": "ฉันอยากให้ความพยายามมันคุ้มค่า",
+      "transliteration": "Chan yaak hai khwaam-phaya-yam man khoom-khaa",
+      "category": "Purpose",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "Grab a drink, we start soon.",
+      "thai": "หยิบเครื่องดื่มนะ เริ่มเร็วๆนี้",
+      "transliteration": "yip khreuuang duem na, roerm reu reu nii",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "Next round of toasts, everyone!",
+      "thai": "ต่อไป ดื่มกันอีกสักแก้วนะทุกคน",
+      "transliteration": "tòr pai, deum kan ik sak kaeo na thuk khon",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "Where do you want the gift?",
+      "thai": "คุณอยากให้ฉันวางของขวัญตรงไหน",
+      "transliteration": "khun yàak hai chan waang khǎawng-khwan trong nǎi",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "Should we light the candles now?",
+      "thai": "จะให้จุดเทียนตอนนี้เลยไหม",
+      "transliteration": "ja hai jout thian dtaawn nii loei mái",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "I love how this place glows.",
+      "thai": "ฉันชอบบรรยากาศที่นี่จัง แสงสวยมาก",
+      "transliteration": "chan chɔ̂p ban-yàat-kàat thîi-nîi jang, saeng suay mâak",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "Let’s dance, even just one song.",
+      "thai": "เต้นกันเถอะ แค่เพลงเดียวก็ได้",
+      "transliteration": "dten gan thə́, khâe phleng diao gôr dâi",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "Who brought the party games?",
+      "thai": "ใครเป็นคนเอาเกมปาร์ตี้มานะ",
+      "transliteration": "khrai bpen khon ao game pâr-tîi maa na",
+      "category": "Celebrations & Parties",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "I make space for what is",
+      "thai": "ฉันเปิดพื้นที่ให้กับสิ่งที่เป็น",
+      "transliteration": "chan bpərt-phuun tîi hâi gàp sìng thîi bpen",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "I return to myself, gently",
+      "thai": "ฉันกลับมาหาตัวเองอย่างอ่อนโยน",
+      "transliteration": "chan glàp maa hǎa tua-eng yàang òn-yôon",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "I don’t have to solve it now",
+      "thai": "ฉันไม่จำเป็นต้องแก้เดี๋ยวนี้",
+      "transliteration": "chan mâi jam-bpen dt̂awng gɛ̂e diao-níi",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "My chest feels softer, one breath at a time",
+      "thai": "อกฉันนิ่มลงทีละลมหายใจ",
+      "transliteration": "òhk chǎn nîm long thii-la khà-lm hǎai-jai",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "I can pause without apologizing",
+      "thai": "ฉันหยุดได้ โดยไม่ต้องขอโทษ",
+      "transliteration": "chan yùt dâi, dôoy mâi dtông khɔ̂ tôt",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "I choose calm over proving myself",
+      "thai": "ฉันเลือกความสงบมากกว่าการพิสูจน์ตัวเอง",
+      "transliteration": "chan lʉ̂uak khwaam-sǒng-bòp mâak-gwàa gàan phí-sùut tua-eng",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "I let my shoulders drop, now",
+      "thai": "ฉันปล่อยไหล่ให้ลดลงตอนนี้",
+      "transliteration": "chan bplòy lài hâi lót long dtaawn-níi",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "I can start with one tiny task",
+      "thai": "ฉันเริ่มได้ด้วยงานเล็กๆ แค่งานเดียวก่อน",
+      "transliteration": "Chan START DAI DUAY NGAN LEK-LEK KAE NGAN DIEW KON",
+      "category": "Strength",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "My strength is being honest right now",
+      "thai": "พลังของฉันคือการพูดความจริงตอนนี้",
+      "transliteration": "Phalang KHOng Chan KUE KAN PHUUT KHWAM JING TON-NI",
+      "category": "Strength",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "I’ll protect my focus today",
+      "thai": "ฉันจะปกป้องโฟกัสของตัวเองวันนี้",
+      "transliteration": "Chan JА ปก-PONG FO-KAS KHOng tua-ENG WAN-NI",
+      "category": "Strength",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "I can slow down without quitting",
+      "thai": "ฉันช้าลงได้โดยไม่ถอย",
+      "transliteration": "Chan CHA-LONG DAI DOY MАЙ THOَي",
+      "category": "Strength",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "I choose steady, not dramatic",
+      "thai": "ฉันเลือกความมั่นคง ไม่ใช่ความดราม่า",
+      "transliteration": "Chan LUEAK KHWAM MAN-KHONG, MAI CHAI KHWAM DRA-MA",
+      "category": "Strength",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "I trust my next decision",
+      "thai": "ฉันไว้ใจการตัดสินใจครั้งถัดไปของตัวเอง",
+      "transliteration": "Chan WAi-JAI KAN TDAT-SIN-JAI KRANG THAT PAI KHOng tua-ENG",
+      "category": "Strength",
+      "generated_at": "2026-12-05T01:33:40.502755"
+    },
+    {
+      "english": "I can handle silence and breathe",
+      "thai": "ฉันอยู่กับความเงียบได้ แล้วค่อยหายใจ",
+      "transliteration": "Chan YU GAB KHWAM NGEEB DAI, lae KOI HAI-JAI",
+      "category": "Strength",
+      "generated_at": "2026-12-05T01:33:40.502755"
     }
   ],
-  "last_updated": "2026-12-03T20:07:18.886772"
+  "last_updated": "2026-12-05T01:33:40.502755"
 }

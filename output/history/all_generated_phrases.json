@@ -29367,7 +29367,399 @@
       "transliteration": "chan ja DOEN NÂA TOR pai TAE ja RAWANG mâak khên",
       "category": "Forgiveness",
       "generated_at": "2026-12-12T10:02:36.013632"
+    },
+    {
+      "english": "I practice when it feels boring.",
+      "thai": "ฉันฝึกแม้มันน่าเบื่อ",
+      "transliteration": "Chan PRAK maem man na beua",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "Long night, I keep going.",
+      "thai": "คืนนี้ยาว ฉันยังไปต่อ",
+      "transliteration": "Khuen nii yao Chan yang pai tor",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "I finish one task, then breathe.",
+      "thai": "ฉันทำงานให้เสร็จหนึ่งอย่าง แล้วค่อยหายใจ",
+      "transliteration": "Chan tam ngan hai set nueng yang Laew khoi hai jai",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "Small steps, no big heroics.",
+      "thai": "ก้าวเล็กๆ ไม่ต้องเป็นฮีโร่",
+      "transliteration": "Gao lek lek mai tong pen hero",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "I re-read the instructions, calmly.",
+      "thai": "ฉันอ่านคำสั่งอีกทีอย่างใจเย็น",
+      "transliteration": "Chan an kham sang ik tee yang jai yen",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "I set a timer, just begin.",
+      "thai": "ฉันตั้งเวลา แล้วเริ่มเลย",
+      "transliteration": "Chan tang wela Laew roem loei",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "I can be tired and still act.",
+      "thai": "จะเหนื่อยแค่ไหน ก็ยังลงมือ",
+      "transliteration": "Ja nueai khae nai ko yang long mue",
+      "category": "Perseverance",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "I like it, but not fully yet.",
+      "thai": "ฉันชอบนะ แต่ยังไม่เต็มที่",
+      "transliteration": "chan chอบ na, dtae yang mai tem thi",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "That sounds reasonable, I’m unconvinced.",
+      "thai": "ฟังดูมีเหตุผลนะ แต่ฉันยังไม่เชื่อ",
+      "transliteration": "fang du mi het pon na, dtae chan yang mai cheu",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "I’m not against it, just cautious.",
+      "thai": "ฉันไม่ได้ต่อต้านนะ แค่ระวังไว้ก่อน",
+      "transliteration": "chan mai dai dtaan na, khae rawang wai gon",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "I disagree, and here’s my reason.",
+      "thai": "ไม่เห็นด้วยนะ, ขอเหตุผลหน่อย",
+      "transliteration": "mai hen duay na, kǒ̌ haet pon noi",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "We’re close, but I see a gap.",
+      "thai": "เราใกล้เคียงกันนะ แต่ฉันเห็นช่องว่าง",
+      "transliteration": "rao glai kiang gan na, dtae chan hen chong wang",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "Let me be honest, I don’t buy it.",
+      "thai": "ขอพูดตรงๆ ฉันไม่เชื่อหรอก",
+      "transliteration": "kǒ̌ phuut trong trong, chan mai cheu rɔ̀k",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "I think that could backfire on costs.",
+      "thai": "ฉันว่านั่นอาจทำให้ต้นทุนบานปลาย",
+      "transliteration": "chan wa nan at tam hai ton thun baan plaai",
+      "category": "Agreeing & Disagreeing",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "I’m making space for growth",
+      "thai": "ฉันกำลังเปิดพื้นที่ให้การเติบโต",
+      "transliteration": "chán GAM-lang bpòet phúuên thîi hâi gaan dtìep-tóo",
+      "category": "Growth",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "I choose one brave step today",
+      "thai": "ฉันเลือกก้าวที่กล้าหนึ่งก้าววันนี้",
+      "transliteration": "chán lʉ̂ak gâao thîi glâa nʉ̀ng gâao wan-níi",
+      "category": "Growth",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "I’m learning through real mistakes",
+      "thai": "ฉันเรียนรู้จากความพลาดจริงๆ",
+      "transliteration": "chán riian-rúu jàak khwaam phlàat jring jàa",
+      "category": "Growth",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "I let yesterday teach me, not stop me",
+      "thai": "ฉันให้เมื่อวานสอนฉัน แต่ไม่ให้มันหยุดฉัน",
+      "transliteration": "chán hâi mûea-waan sɔ̌ɔn chán dtàe mâi hâi man yùt chán",
+      "category": "Growth",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "I’m building trust with consistent effort",
+      "thai": "ฉันกำลังสร้างความเชื่อมั่นด้วยความพยายามสม่ำเสมอ",
+      "transliteration": "chán GAM-lang sâang khwaam chʉ̂a-mân dûai khwaam phayaai aam som-dee-sOEmO",
+      "category": "Growth",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "My thoughts don’t get to drive",
+      "thai": "ความคิดฉันไม่ได้เป็นคนขับ",
+      "transliteration": "khwaam khít chǎn mâi dâi bpen khon kàp",
+      "category": "Growth",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "I ask, then I listen for answers",
+      "thai": "ฉันถาม แล้วฉันก็ฟังคำตอบ",
+      "transliteration": "chǎn thǎam lɛ́ew chǎn gɔ́o fang kham-dtɔ̀ɔp",
+      "category": "Growth",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "Right now, relax your belly",
+      "thai": "ตอนนี้ผ่อนท้องลง",
+      "transliteration": "Tɔn níi phàawn tĥɔng long",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "Soften your grip on expectations",
+      "thai": "ปล่อยมือจากความคาดหวัง",
+      "transliteration": "PàLÒI mʉʉ jàak khwaam khâat wǎng",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "Feel the air at your lips",
+      "thai": "สัมผัสลมหายใจที่ริมฝีปาก",
+      "transliteration": "Sạm pʰàt lɔm hǎai jai thîi rim fǐi pàak",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "Listen, one sound at a time",
+      "thai": "ฟังเสียงทีละอย่าง",
+      "transliteration": "Fang sǐiang thii láʔ yàang",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "Notice warmth behind your eyes",
+      "thai": "สังเกตความอุ่นหลังดวงตา",
+      "transliteration": "Sǎngเก̀et khwaam ûun hǎlang duang dtaa",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "Let your jaw hang loose",
+      "thai": "ปล่อยให้กรามห้อยหลวม",
+      "transliteration": "PàLÒI hâi graam hɔ́i lùam",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "Be here, not in the story",
+      "thai": "อยู่กับปัจจุบัน อย่าไปกับเรื่องเล่า",
+      "transliteration": "Yùu gàp pàt jù buan yàa bpai gàp rʉ̂ang lâo",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "I journal, then let it go.",
+      "thai": "ฉันเขียนไดอารี่ แล้วปล่อยให้มันผ่านไป",
+      "transliteration": "chan khian diaarii, lɛ́w plɔ̀i hâi man phàan pai",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "I water seeds and watch time.",
+      "thai": "ฉันรดน้ำเมล็ดพันธุ์ แล้วดูเวลาผ่านไป",
+      "transliteration": "chan rot náam mélt phan, lɛ́w duu wéla phàan pai",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "I bake small cookies for neighbors.",
+      "thai": "ฉันอบคุกกี้ชิ้นเล็กให้เพื่อนบ้าน",
+      "transliteration": "chan òp khúk-kîi chín lek hâi phʉ̂an bâan",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "I practice calligraphy for ten minutes.",
+      "thai": "ฉันฝึกคัดลายมือสิบถึงยี่สิบนาที",
+      "transliteration": "chan fʉ̀k khát-laai mʉʉ sìp thʉ̌ung yîsip-naa-thii",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "I play a game, no achievements.",
+      "thai": "ฉันเล่นเกม แบบไม่ต้องมีอะไรต้องชนะ",
+      "transliteration": "chan lên kem, bàep mâi dtông mii à-rai dtâwng chá-na",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "I sketch tiny doodles on scrap paper.",
+      "thai": "ฉันขีดดราฟต์ตัวเล็กๆ บนกระดาษเศษๆ",
+      "transliteration": "chan khìit draaf tôa-lék, bon krà-dàat sèt sèt",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "I listen to one album fully.",
+      "thai": "ฉันเปิดฟังอัลบั้มเดียวให้จบทั้งชุด",
+      "transliteration": "chan bpèt fang an-láp diao hâi jòp tháng chùt",
+      "category": "Hobbies & Free Time",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "I want your opinion, always",
+      "thai": "ฉันอยากฟังความเห็นจากเธอเสมอ",
+      "transliteration": "Chan YAak fang khwaam REN jaak THoe S AEmO",
+      "category": "Love",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "Let me be your comfort",
+      "thai": "ให้ฉันเป็นที่พึ่งใจของเธอนะ",
+      "transliteration": "H âi chan bpen thîi phêng jai khong THoe na",
+      "category": "Love",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "I’m on your side, no doubt",
+      "thai": "ฉันอยู่ข้างเธอเสมอ ไม่ต้องสงสัย",
+      "transliteration": "Chan YÛu khâang THoe S AEmO Mâi dt̂xng sǒng sai",
+      "category": "Love",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "Your patience turns my chaos",
+      "thai": "ความอดทนของเธอทำให้ความวุ่นวายฉันสงบลง",
+      "transliteration": "Khwarm ât thon khong THoe tam hâi khwaam vun wai chan s0ng bop long",
+      "category": "Love",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "I choose us in every choice",
+      "thai": "ฉันเลือกเราทุกครั้ง ที่ต้องตัดสินใจ",
+      "transliteration": "Chan LIOAk rao thúk khrang thîi dt̂xng dtat SIN chai",
+      "category": "Love",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "Promise me, we keep trying",
+      "thai": "สัญญานะ ว่าเราจะพยายามด้วยกัน",
+      "transliteration": "San yaa na wa rao jâ pai YAam dûai gan",
+      "category": "Love",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "Your kindness makes me soften",
+      "thai": "ความใจดีของเธอทำให้ฉันอ่อนโยนลง",
+      "transliteration": "Khwarm jai dii khong THoe tam hâi chan âon yoon long",
+      "category": "Love",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "Push through, but stay in control",
+      "thai": "สู้ต่อไป แต่ยังคุมฟอร์มให้ได้",
+      "transliteration": "súu tòr bpai, dtàe yang khum FORm hai dâai",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "Train your whole body, not just arms",
+      "thai": "ฝึกทั้งตัว อย่าเน้นแค่แขน",
+      "transliteration": "fɯ̀k thâang tua, yàa nên khâe khǎen",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "Switch workouts, keep your body guessing",
+      "thai": "สลับท่าออกกำลังกาย ให้ร่างกายเดาไม่ถูก",
+      "transliteration": "sà-làp thâa àuk kam-lang kaai, hâi râang-gaai dǔao mâi tùuk",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "Short rest, then back to the work",
+      "thai": "พักสั้นๆ แล้วกลับไปทำต่อ",
+      "transliteration": "phak sǎn sǎn, láeo glàap bpai tam tòr",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "Move with purpose, every minute counts",
+      "thai": "ขยับด้วยความตั้งใจ นาทีนี้ต้องมีความหมาย",
+      "transliteration": "kha-yáp dûai khwaam dtâng-jai, náa-tîi níi dtɔ̂ng mii khwaam-măai",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "Check posture, ribs stacked over hips",
+      "thai": "เช็กท่าทาง ซี่โครงเรียงเหนือสะโพก",
+      "transliteration": "chék thâa thaang, sìi-khrǒng riiang nǔea sà-phôok",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "Let your breath guide your pace",
+      "thai": "ให้ลมหายใจพา จังหวะของคุณไป",
+      "transliteration": "hây lom-hǎai-jai phaa, jàb-phàa khɔ̌̌ng khun bpai",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "Thanks for being my steady friend",
+      "thai": "ขอบคุณที่เป็นเพื่อนที่มั่นคงของฉันนะ",
+      "transliteration": "Khob Khun Tîi Bpen Phêuan Thîi Man-khong Khǎawng Chan Ná",
+      "category": "Friendship",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "I’m lucky to have you",
+      "thai": "ฉันโชคดีที่มีเธอนะ",
+      "transliteration": "Chan Chôhk-dii Thîi Mii Thoe Ná",
+      "category": "Friendship",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "Your friendship keeps me grounded",
+      "thai": "มิตรภาพของเธอทำให้ฉันยืนมั่น",
+      "transliteration": "Mit-traphâap Khǎawng Thoe Tam Hâi Chan Yuen Man",
+      "category": "Friendship",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "We can be awkward together",
+      "thai": "เราไม่ต้องเก่งตลอดก็ได้ แค่เป็นกันเองก็พอ",
+      "transliteration": "Rao Mâi Tông Gêng Tà-lòt Gâi Dtae Bpen Gan-eng Gâk Phô",
+      "category": "Friendship",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "I trust your judgment",
+      "thai": "ฉันไว้ใจคำตัดสินใจของเธอ",
+      "transliteration": "Chan Wâi-jai Kham Tàt-sin-jai Khǎawng Thoe",
+      "category": "Friendship",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "You make my worries smaller",
+      "thai": "ความกังวลของฉันเล็กลงเวลาอยู่กับเธอ",
+      "transliteration": "Khwaam Kang-won Khǎawng Chan Lék Long Wela Yùu Gàp Thoe",
+      "category": "Friendship",
+      "generated_at": "2026-12-13T07:54:00.515750"
+    },
+    {
+      "english": "Thanks for the real talk",
+      "thai": "ขอบคุณที่คุยกันแบบจริงใจ",
+      "transliteration": "Khob Khun Thîi Khui Gan Bàep Jing-jai",
+      "category": "Friendship",
+      "generated_at": "2026-12-13T07:54:00.515750"
     }
   ],
-  "last_updated": "2026-12-12T10:02:36.013632"
+  "last_updated": "2026-12-13T07:54:00.515750"
 }

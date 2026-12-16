@@ -1123,7 +1123,39 @@
     {
       "category": "Success",
       "date": "2026-12-15"
+    },
+    {
+      "category": "Work & Office",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "Hotel & Accommodation",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "Meeting People & Greetings",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "Shopping & Prices",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "Inspiration",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "Doctor & Pharmacy",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "Confidence",
+      "date": "2026-12-16"
+    },
+    {
+      "category": "Ordering Food & Dining",
+      "date": "2026-12-16"
     }
   ],
-  "last_updated": "2026-12-15T14:36:00.559798"
+  "last_updated": "2026-12-16T08:55:38.144011"
 }

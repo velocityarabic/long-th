@@ -30543,7 +30543,399 @@
       "transliteration": "khɔ̌ khwaam chûay lʉa lɛ̂o tham tɔ̀r hai sǎm-rèt",
       "category": "Success",
       "generated_at": "2026-12-15T14:36:00.532575"
+    },
+    {
+      "english": "Who can approve my overtime request?",
+      "thai": "ใครเป็นคนอนุมัติการทำงานล่วงเวลาของฉัน",
+      "transliteration": "Khrǒng pen khon anumát kaan tham-ngaan lùaang-wela khǒng chan",
+      "category": "Work & Office",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "I need to print from my laptop.",
+      "thai": "ฉันต้องการพิมพ์จากคอมพิวเตอร์ของฉัน",
+      "transliteration": "Chan tǒnggaan phim phak jàak khǭm-phiw-təə-őr khǒng chan",
+      "category": "Work & Office",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "Can I reserve a desk for tomorrow?",
+      "thai": "ขอจองที่นั่งโต๊ะพรุ่งนี้ได้ไหม",
+      "transliteration": "Khǭ jòng thîi-nâng tóh phârung-níi dâi mái",
+      "category": "Work & Office",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "Is there a quiet room for calls?",
+      "thai": "มีห้องเงียบไว้คุยโทรศัพท์ไหม",
+      "transliteration": "Mii hǒng ngîiap wái khui thoo-rá-sàp",
+      "category": "Work & Office",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "Where do I put used batteries?",
+      "thai": "ฉันวางแบตเตอรี่ที่ใช้แล้วตรงไหน",
+      "transliteration": "Chan waang bàt-ter-rîi thîi chái lɛ́o trong nǎi",
+      "category": "Work & Office",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "I’d like to order office stationery.",
+      "thai": "ฉันอยากสั่งอุปกรณ์เครื่องเขียนในสำนักงาน",
+      "transliteration": "Chan yàak sàng up-kar-nee khʉʉng- khii-en nai sam-nák-ngaan",
+      "category": "Work & Office",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "Do I need to wear a safety vest?",
+      "thai": "ต้องใส่เสื้อกั๊กนิรภัยไหม",
+      "transliteration": "Tɔ̂ng sài sʉ̂a-gák ní-ra-phai mái",
+      "category": "Work & Office",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "How do I get the room key?",
+      "thai": "รับกุญแจห้องยังไงคะ",
+      "transliteration": "Ráp gùj chìng háawng yang ngai khrá",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "Is there 24-hour reception?",
+      "thai": "ที่แผนกต้อนรับเปิดตลอด 24 ชั่วโมงไหม",
+      "transliteration": "Thîe phaaen tát nááp bèid t-lôaht-sìp sòrng chûa mong mǎi",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "Can I request a room near elevators?",
+      "thai": "ขอห้องใกล้ลิฟต์ได้ไหมคะ",
+      "transliteration": "Kho ĥ̂̂̂ng glài líft dâi mǎi khrá",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "Does the hotel have laundry service?",
+      "thai": "โรงแรมมีบริการซักรีดไหม",
+      "transliteration": "Rong raem mii boriikaan sák rìid mǎi",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "Is there hot water in the shower?",
+      "thai": "มีน้ำอุ่นสำหรับอาบไหม",
+      "transliteration": "Mii náam ûun sǎm-ràp aap mǎi",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "What time is breakfast on weekends?",
+      "thai": "วันหยุดเสาร์อาทิตย์อาหารเช้าเริ่มกี่โมง",
+      "transliteration": "Wan yùt sâo a-thít aa-hǎan châo rêrm gìi mohng",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "Do you have a swimming pool?",
+      "thai": "มีสระว่ายน้ำไหม",
+      "transliteration": "Mii sà-raa waaai náam mǎi",
+      "category": "Hotel & Accommodation",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "Hi, are you free to help?",
+      "thai": "สวัสดีค่ะ ขอรบกวนช่วยได้ไหมคะ",
+      "transliteration": "sa-wat-dee kA khO ra-bu-an chUay dâi mAy kha",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "Excuse me, what time is check-in?",
+      "thai": "ขอโทษนะคะ เช็กอินเริ่มกี่โมงคะ",
+      "transliteration": "khO-thot na kha chek-in rêm gi-mOng kha",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "Hi, I’m waiting for someone.",
+      "thai": "สวัสดีค่ะ ฉันรอคนอยู่นะ",
+      "transliteration": "sa-wat-dee kA chAn rOr khon yùu nA",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "Do you know a good Thai restaurant?",
+      "thai": "คุณพอจะแนะนำร้านอาหารไทยดีๆ ได้ไหม",
+      "transliteration": "khun phO ja-naa nAm rÂan aa-hAAan thAy dii dii dâi mAy",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "Nice to meet you, I’m studying Thai.",
+      "thai": "ยินดีที่ได้รู้จักค่ะ ฉันกำลังเรียนภาษาไทยอยู่",
+      "transliteration": "yin-dee thîi dâi rúu-chàk kA chAn gam-lang riian phaa-sǎa thAy yùu",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "Sorry, I think I’m lost.",
+      "thai": "ขอโทษนะคะ ฉันหลงทางนิดหน่อย",
+      "transliteration": "khO-thot na kha chAn long-thaang nit-nòi",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "Can I borrow a charger, please?",
+      "thai": "ขอที่ชาร์จหน่อยได้ไหมคะ",
+      "transliteration": "khO thîi chAA t chOt noi dâi mAi kha",
+      "category": "Meeting People & Greetings",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "Can I see the price tag?",
+      "thai": "ขอดูป้ายราคาหน่อยได้ไหมคะ",
+      "transliteration": "kǒr duu pàai raa khaa nòi dâai mái khrá",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "Do you have this in black?",
+      "thai": "อันนี้มีสีดำไหมคะ",
+      "transliteration": "an née mii sǐi dam mái khrá",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "Is there a sale on accessories?",
+      "thai": "มีโปรลดราคาเครื่องประดับไหมคะ",
+      "transliteration": "mii pro lót raa khʉ̂ʉa pràdàp mái khrá",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "What is the cheapest version?",
+      "thai": "รุ่นที่ถูกที่สุดคืออันไหนคะ",
+      "transliteration": "rûn thîi thùuk thîi sùut khʉʉa an nǎi khrá",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "Do you have it in my size?",
+      "thai": "มีไซซ์นี้ไหมคะ",
+      "transliteration": "mii sǎi thîi née mái khrá",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "Does it include batteries?",
+      "thai": "มีถ่านแถมให้ไหมคะ",
+      "transliteration": "mii thâan thɛ̌ɛm hâi mái khrá",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "How much for the refill?",
+      "thai": "เติมแบบรีฟิล ราคาเท่าไหร่คะ",
+      "transliteration": "term bàep riifil raa khaa thâo-rài khrá",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "I speak to myself like a friend.",
+      "thai": "ฉันคุยกับตัวเองเหมือนเพื่อนคนหนึ่ง",
+      "transliteration": "chan khui kap tua eng muean phuean khon neung",
+      "category": "Inspiration",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "I forgive the pause, then begin.",
+      "thai": "ฉันให้อภัยช่วงหยุดพัก แล้วค่อยเริ่มใหม่",
+      "transliteration": "chan hai ai chuang yut phak laeo khoi roem mai",
+      "category": "Inspiration",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "I choose one task and commit fully.",
+      "thai": "ฉันเลือกงานหนึ่งอย่างแล้วตั้งใจทำให้สุด",
+      "transliteration": "chan lueak ngan nueng yang laeo tangchai tham hai sut",
+      "category": "Inspiration",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "My body leads, my mind follows.",
+      "thai": "ร่างกายพาไป ใจค่อยตามมา",
+      "transliteration": "rangkay pha pai chai khroi tam ma",
+      "category": "Inspiration",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "I make it easier, then keep going.",
+      "thai": "ฉันทำให้มันง่ายขึ้น แล้วเดินหน้าต่อ",
+      "transliteration": "chan tham hai man ngai khuen laeo doen na khot",
+      "category": "Inspiration",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "I ask, what’s the next right thing?",
+      "thai": "ฉันถามตัวเองว่า ขั้นต่อไปที่ถูกต้องคืออะไร",
+      "transliteration": "chan thamma tua eng wa khan tor pai thi thuk tong khue arai",
+      "category": "Inspiration",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "I turn fear into kind action.",
+      "thai": "ฉันเปลี่ยนความกลัวให้เป็นการกระทำที่อ่อนโยน",
+      "transliteration": "chan plian khwam klua hai pen kan kra tam thi on-yon",
+      "category": "Inspiration",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "I need a medicine refill today",
+      "thai": "ขอยาเติมวันนี้ได้ไหมครับ",
+      "transliteration": "khǒr ya tông wan níi dai mái khráp",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "I lost my prescription, what now",
+      "thai": "ทำหายใบสั่งยาแล้ว ต้องทำยังไงครับ",
+      "transliteration": "tham hǎai bai sàng ya lɛ́ɛo dtɔ̂ng tham yang-ngai khráp",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "Can I see a doctor for flu",
+      "thai": "วันนี้หมอตรวจไข้หวัดให้ได้ไหมครับ",
+      "transliteration": "wan níi mɔ̌ɔ dt rùat khái wàt hâi dai mái khráp",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "Is there a clinic that speaks English",
+      "thai": "คลินิกที่มีคนพูดอังกฤษได้ไหมครับ",
+      "transliteration": "khlìnik thîi mii khon phûut aŋ-grìt dâi mái khráp",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "Do I need a lab test",
+      "thai": "ต้องตรวจเลือดไหมครับ",
+      "transliteration": "dtɔ̂ng trùat lʉ̂uat mái khráp",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "What should I avoid while taking this",
+      "thai": "ระหว่างกินยานี้ หลีกเลี่ยงอะไรบ้างครับ",
+      "transliteration": "rá-wàang gin ya níi lǐi k lìang à-rai bâang khráp",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "My cough is worse at night",
+      "thai": "ไอหนักขึ้นตอนกลางคืนเลยครับ",
+      "transliteration": "aai nàk khʉ̂en tɔɔn klang-kʉʉn loei khráp",
+      "category": "Doctor & Pharmacy",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "I can be confident and kind.",
+      "thai": "ฉันมั่นใจได้ และก็ยังใจดีได้",
+      "transliteration": "chán mânjai dâi, lɛ́w kâ yng jai-dii dâi",
+      "category": "Confidence",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "I’ll start even if I’m unsure.",
+      "thai": "ฉันจะเริ่มก่อน แม้ยังไม่มั่นใจเต็มร้อย",
+      "transliteration": "chán jà rm̂ea kon, mɛ́ːng yang mânjai tem-rói",
+      "category": "Confidence",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "My confidence grows with practice.",
+      "thai": "ความมั่นใจของฉันเติบโตจากการซ้อม",
+      "transliteration": "khwǎam mânjai kɔ̌ng chán təu-btòak jàak gaan sɔ̂ɔm",
+      "category": "Confidence",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "I’ll speak with a steady breath.",
+      "thai": "ฉันจะพูดด้วยลมหายใจที่นิ่ง",
+      "transliteration": "chán jà pûut dûai lòm hǎai-jai thîi nîng",
+      "category": "Confidence",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "I trust my timing, right now.",
+      "thai": "ฉันเชื่อจังหวะของตัวเอง ตอนนี้เลย",
+      "transliteration": "chán chʉ̂a jaw-jà-wà kɔ̌ng dtua-eng, dɔɔn-níi ləə y",
+      "category": "Confidence",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "I can ask for clarification.",
+      "thai": "ฉันขอถามเพื่อให้เข้าใจชัดเจนได้",
+      "transliteration": "chán kɔ̌ɔ tham phʉ̂a hâi kâo-jai chát- jəən dâi",
+      "category": "Confidence",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "I don’t need permission to try.",
+      "thai": "ฉันไม่ต้องขออนุญาตเพื่อจะลอง",
+      "transliteration": "chán mâi dt̂ɔ̂ng kɔ̌ɔ anuyâat phʉ̂a jà lɔ́ɔng",
+      "category": "Confidence",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "Hi, can I see today’s specials?",
+      "thai": "สวัสดีค่ะ ขอเมนูพิเศษวันนี้ได้ไหมคะ",
+      "transliteration": "sawatdii kʰa, kʰɔː meːnu phíseht wan nii dai mǎi kʰa",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "What’s the chef’s signature dish?",
+      "thai": "เมนูที่เชฟแนะนำที่สุดคืออะไรคะ",
+      "transliteration": "meːnu thîi chèf nɛ̂h-nam thîi-sùt kheʉʔ a-rai kʰa",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "I’ll take this with jasmine rice.",
+      "thai": "ขอข้าวหอมมะลิด้วยนะคะ",
+      "transliteration": "kʰɔː kʰâao hɔ̂ɔm ma-lìi dûai ná kʰa",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "Can I get extra noodles, please?",
+      "thai": "ขอเส้นเพิ่มได้ไหมคะ",
+      "transliteration": "kʰɔː sen pʰîim dai mǎi kʰa",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "Is the sauce on the side?",
+      "thai": "ซอสแยกเสิร์ฟได้ไหมคะ",
+      "transliteration": "sɔ̂ːt yâek sêr-f dai mǎi kʰa",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "Could I try it without chili?",
+      "thai": "ขอลองแบบไม่ใส่พริกได้ไหมคะ",
+      "transliteration": "kʰɔː lɔɔng bàep mâi sài phrík dai mǎi kʰa",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-16T08:55:38.123203"
+    },
+    {
+      "english": "Do you offer spicy level ratings?",
+      "thai": "เผ็ดระดับไหนถึงจะกำลังดีคะ",
+      "transliteration": "phèt ra-dàp nǎi thʉ̌ŋ jà kam-lang dii kʰa",
+      "category": "Ordering Food & Dining",
+      "generated_at": "2026-12-16T08:55:38.123203"
     }
   ],
-  "last_updated": "2026-12-15T14:36:00.532575"
+  "last_updated": "2026-12-16T08:55:38.123203"
 }

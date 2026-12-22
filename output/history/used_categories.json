@@ -1315,7 +1315,39 @@
     {
       "category": "Banking & Money",
       "date": "2026-12-20"
+    },
+    {
+      "category": "Weather & Small Talk",
+      "date": "2026-12-22"
+    },
+    {
+      "category": "Making Plans",
+      "date": "2026-12-22"
+    },
+    {
+      "category": "Work & Office",
+      "date": "2026-12-22"
+    },
+    {
+      "category": "Doctor & Pharmacy",
+      "date": "2026-12-22"
+    },
+    {
+      "category": "Inspiration",
+      "date": "2026-12-22"
+    },
+    {
+      "category": "Hotel & Accommodation",
+      "date": "2026-12-22"
+    },
+    {
+      "category": "Ordering Food & Dining",
+      "date": "2026-12-22"
+    },
+    {
+      "category": "Meeting People & Greetings",
+      "date": "2026-12-22"
     }
   ],
-  "last_updated": "2026-12-20T22:09:50.642215"
+  "last_updated": "2026-12-22T01:14:02.426179"
 }

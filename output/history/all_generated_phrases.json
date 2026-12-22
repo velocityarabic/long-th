@@ -33287,7 +33287,399 @@
       "transliteration": "wan-níi bpen yang-ngai kha, dii-jai thîi dâai jəə gan",
       "category": "Meeting People & Greetings",
       "generated_at": "2026-12-22T01:14:02.402477"
+    },
+    {
+      "english": "How much is the delivery fee?",
+      "thai": "ค่าส่งเท่าไหร่ครับ",
+      "transliteration": "KHA-sŏng thaow-rài khráp",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "Can I get a price match?",
+      "thai": "ช่วยจับคู่ราคากับร้านอื่นได้ไหมครับ",
+      "transliteration": "Chûay jàp-khûu raa-khǎa gàp ráan èʉn dâi mǎi khráp",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "Is there a minimum order amount?",
+      "thai": "มีขั้นต่ำในการสั่งซื้อไหมครับ",
+      "transliteration": "Mii tâam-dȯm nai-gkaan sàng-sʉ́ʉ khǎai mǎi khráp",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "Can I choose the size myself?",
+      "thai": "ขอเลือกไซส์เองได้ไหมครับ",
+      "transliteration": "Khǒ líaek sǎi něng dâi mǎi khráp",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "Do you offer a student discount?",
+      "thai": "มีส่วนลดนักเรียนหรือเปล่าครับ",
+      "transliteration": "Mii sǔuan lót nák-riian rʉ̌ʉ bplào khráp",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "Can I pay with PromptPay?",
+      "thai": "จ่ายด้วยพรอมท์เพย์ได้ไหมครับ",
+      "transliteration": "Jàai dûay phráwm-phêi dâi mǎi khráp",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "Do you have this in limited stock?",
+      "thai": "ของชิ้นนี้เหลือไม่มากแล้วใช่ไหมครับ",
+      "transliteration": "Khǎawng chín-níi lǔue mâi mâak lɛ́ɛo châi mǎi khráp",
+      "category": "Shopping & Prices",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "I’ve got this, even if shaky.",
+      "thai": "ฉันทำได้นะ แม้จะยังไม่มั่นคง",
+      "transliteration": "chan tam dai na MAE ja yang mai mankhong",
+      "category": "Confidence",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "I believe my mind will catch up.",
+      "thai": "ฉันมั่นใจว่าใจจะตามมาได้",
+      "transliteration": "chan manchai wa jai ca dtaam maa dai",
+      "category": "Confidence",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "I can pause and still be confident.",
+      "thai": "ฉันหยุดคิดได้ แล้วมั่นใจต่อ",
+      "transliteration": "chan yut khit dai lae manchai tor",
+      "category": "Confidence",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "I speak slower, and I’m stronger.",
+      "thai": "ฉันพูดช้าลงได้ แล้วดูมั่นใจขึ้น",
+      "transliteration": "chan phut chaa long dai lae du manchai kheun",
+      "category": "Confidence",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "My confidence is quiet, but real.",
+      "thai": "ความมั่นใจของฉันเงียบ แต่จริงใจ",
+      "transliteration": "khwaam manchai khong chan ngiap dtae jing jai",
+      "category": "Confidence",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "I don’t need to prove myself today.",
+      "thai": "วันนี้ฉันไม่ต้องพิสูจน์ตัวเอง",
+      "transliteration": "wan nii chan mai dtong phisuot tua eng",
+      "category": "Confidence",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "I know what I want to say.",
+      "thai": "ฉันรู้แล้วว่าฉันอยากพูดอะไร",
+      "transliteration": "chan ru laeo wa chan yaak phut arai",
+      "category": "Confidence",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "I’ll try first, even imperfectly.",
+      "thai": "ฉันจะลองก่อน แม้จะยังไม่เป๊ะ",
+      "transliteration": "chan JORNG gòn maa jà yang BẸH",
+      "category": "Courage",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "I’ll tell the truth, even softly.",
+      "thai": "ฉันจะบอกความจริง แม้จะพูดเบาๆ",
+      "transliteration": "chan Jà bòK khwaam JING mâe jà phûut bao bao",
+      "category": "Courage",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "I’ll do the right thing now.",
+      "thai": "ฉันจะทำสิ่งที่ถูกต้องตอนนี้",
+      "transliteration": "chan Jà tham sìng thîi thùuk tông t0n níi",
+      "category": "Courage",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "I’ll admit I’m lost, then move.",
+      "thai": "ฉันยอมรับว่าหลงแล้วค่อยเดินต่อ",
+      "transliteration": "chan yom rúap wâa long lɛ́ɛo kôi DERn dtòr",
+      "category": "Courage",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "I won’t let fear drive me.",
+      "thai": "ฉันจะไม่ให้ความกลัวพาฉันไป",
+      "transliteration": "chan Jà mâi hây khwaam GLUA phaa chan bpai",
+      "category": "Courage",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "I’ll make the call, no hiding.",
+      "thai": "ฉันจะโทรเอง ไม่หลบหนี",
+      "transliteration": "chan Jà THOO roeng mâi lòp nǐi",
+      "category": "Courage",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "I’ll speak clearly, even if awkward.",
+      "thai": "ฉันจะพูดชัดๆ แม้มันจะดูเกร็ง",
+      "transliteration": "chan Jà phûut chát chát mâe man jà dûu GRENG",
+      "category": "Courage",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "Joy, even in ordinary moments.",
+      "thai": "ความปีติอยู่กับฉัน แม้ในช่วงเวลาทั่วไป",
+      "transliteration": "khwaam PI ti yù kap chăn mɛ̂a nai chûang wé la thûa pai",
+      "category": "Joy",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "I exhale, and joy grows louder.",
+      "thai": "ฉันหายใจออก แล้วความปีติก็เด่นขึ้น",
+      "transliteration": "chăn hǎai jai òok lɛ́w khwaam PI ti gô dtèn kheun",
+      "category": "Joy",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "My heart feels warm, right now.",
+      "thai": "หัวใจฉันอุ่นอยู่ตอนนี้เลย",
+      "transliteration": "hûa jai chăn ûun yù dtaawn níi lœi",
+      "category": "Joy",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "I feel joy in small everyday wins.",
+      "thai": "ฉันรู้สึกเป็นสุขกับชัยชนะเล็กๆ ในทุกวัน",
+      "transliteration": "chăn rú sɯ̀ek bpen sùk kap chai chná na lék lek nai thúk wan",
+      "category": "Joy",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "Today feels lighter, like breathing space.",
+      "thai": "วันนี้มันเบาขึ้น เหมือนมีที่ว่างให้หายใจ",
+      "transliteration": "wan níi man béa kheun mʉ̌an mii thîi wâang hâi hǎai jai",
+      "category": "Joy",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "I notice joy, then I smile.",
+      "thai": "ฉันสังเกตเห็นความปีติ แล้วก็ยิ้ม",
+      "transliteration": "chăn sǎng gèet hěn khwaam PI ti lɛ́w gɔ́ yím",
+      "category": "Joy",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "Joy comes when I stop rushing.",
+      "thai": "ความปีติมาเมื่อฉันหยุดรีบ",
+      "transliteration": "khwaam PI ti maa mʉ̂a chăn yùt riip",
+      "category": "Joy",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "Say no, then breathe and relax",
+      "thai": "พูดไม่ได้นะ แล้วหายใจลึกๆ สักที",
+      "transliteration": "Phûut mây dâi ná, lálêw hǎai-jai lûuk-lûuk sàk thii",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "Create a tiny routine, right now",
+      "thai": "เริ่มรูทีนเล็กๆ ตอนนี้เลย",
+      "transliteration": "Rerm ruutin lék lék dton-níi loei",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "Keep a promise to yourself",
+      "thai": "รักษาคำสัญญากับตัวเอง",
+      "transliteration": "Rák-sǎa kham sanyaa gàp dtua-eeng",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "Turn off autopilot for one moment",
+      "thai": "หยุดทำตามอัตโนมัติแป๊บหนึ่ง",
+      "transliteration": "Yùut tam dtam àt-thà-ná-mát tɛ̀p nʉ̀ng",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "Write your values in one line",
+      "thai": "เขียนค่านิยมของคุณแค่หนึ่งบรรทัด",
+      "transliteration": "Khǐian khâa-niyom khǎawng khun khâe nʉ̀ng ban-thát",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "Practice one hard conversation calmly",
+      "thai": "ซ้อมคุยเรื่องยากๆ อย่างใจเย็น",
+      "transliteration": "Sɔ́m kui rʉ̂ang yâak yâak yàang jǎi yen",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "Move your body for two songs",
+      "thai": "ขยับร่างกายตามเพลงสองเพลง",
+      "transliteration": "Khayàp râang-kàai dtaam phleng sɔ̌ng phleng",
+      "category": "Self Improvement",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "I set my mind down gently.",
+      "thai": "ฉันวางใจลงอย่างอ่อนโยน",
+      "transliteration": "chán w jai long yàang àon-yòoen",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "Right now, I soften my breath’s grip.",
+      "thai": "ตอนนี้ ฉันปล่อยแรงยึดของลมหายใจ",
+      "transliteration": "tɔɔn níi chán plòi yeud kɔ̌ɔng lom hǎai jai",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "I notice tension, then I choose ease.",
+      "thai": "ฉันสังเกตความตึง แล้วเลือกความผ่อนคลาย",
+      "transliteration": "chán sǎng-kèt khwaam teung lɛ́ew lʉ̂ak khwaam phàawn-khlaai",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "My inner world can be quiet.",
+      "thai": "โลกในใจของฉันสามารถเงียบได้",
+      "transliteration": "lôok nai jai khɔ̌ɔng chǎn sǎa-mâat ngîap dâai",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "I let myself be unfinished.",
+      "thai": "ฉันยอมให้ตัวเองยังไม่สมบูรณ์",
+      "transliteration": "chán yɔ̌m hâi tua-eeng yang mâi sǒm-boon",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "I return to calm, not speed.",
+      "thai": "ฉันกลับไปหาความสงบ ไม่ใช่ความเร็ว",
+      "transliteration": "chán glàp bpai hǎa khwaam sǒng-bòp mâi châi khwaam reo",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "I breathe out longer, easing everything.",
+      "thai": "ฉันหายใจออกยาวขึ้น แล้วทุกอย่างจะเบาลง",
+      "transliteration": "chán hǎai jai òok yaao kheun lɛ́ew thúk yàang jà beng-long",
+      "category": "Inner Peace",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "Hope meets me at the edges",
+      "thai": "ความหวังเจอฉันตรงขอบวันเสมอ",
+      "transliteration": "kwaam whang jor chun trong khaep wan samee",
+      "category": "Hope",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "I choose one hopeful thing today",
+      "thai": "ฉันเลือกสิ่งเล็กๆ ที่มีความหวังวันนี้",
+      "transliteration": "chan lueak sing lek lek thi mi kwaam whang wan nee",
+      "category": "Hope",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "Hope says keep going, quietly",
+      "thai": "ความหวังบอกให้ฉันไปต่ออย่างเงียบๆ",
+      "transliteration": "kwaam whang bok hai chan bpai dto yaang ngiap ngiap",
+      "category": "Hope",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "I let hope soften my shoulders",
+      "thai": "ฉันปล่อยให้ความหวังทำให้ไหล่เบาลง",
+      "transliteration": "chan ploi hai kwaam whang tham hai lai balng long",
+      "category": "Hope",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "Hope turns waiting into movement",
+      "thai": "ความหวังเปลี่ยนการรอให้กลายเป็นการขยับ",
+      "transliteration": "kwaam whang plian gaan ra hai glai bpen gaan k y b",
+      "category": "Hope",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "I speak hope, even imperfectly",
+      "thai": "ฉันพูดความหวังออกมา ถึงจะยังไม่เป๊ะ",
+      "transliteration": "chan phuut kwaam whang ok maa thung ja yang mai p ee",
+      "category": "Hope",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "Hope reminds me I can restart",
+      "thai": "ความหวังเตือนฉันว่าฉันเริ่มใหม่ได้เสมอ",
+      "transliteration": "kwaam whang tuuen chun waa chan roerm mai dai sa-moe",
+      "category": "Hope",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "Is this bus going downtown?",
+      "thai": "รถคันนี้ไปตัวเมืองไหมครับ",
+      "transliteration": "Rot khan ní bpai tua meuang mái khráp",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "Can I board through the back?",
+      "thai": "ขึ้นทางประตูหลังได้ไหมครับ",
+      "transliteration": "Kh thang bprà-tuu lang dai mái khráp",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "Does this line go to the pier?",
+      "thai": "เส้นนี้ไปท่าเรือไหมครับ",
+      "transliteration": "Sen ní bpai thàao rưa mái khráp",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "Which direction is this train headed?",
+      "thai": "ขบวนนี้ไปทางไหนครับ",
+      "transliteration": "Khà-buaan ní bpai thang nǎi khráp",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "Is the train running late today?",
+      "thai": "วันนี้รถไฟมาช้าหรือเปล่าครับ",
+      "transliteration": "Wan ní rot fai maa cháa rʉ̌o bplàaw khráp",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "How do I find my platform number?",
+      "thai": "ต้องดูหมายเลขชานชาลายังไงครับ",
+      "transliteration": "Tông duu mǎai léek chaan-cha-laa yang ngai khráp",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-22T23:41:36.559611"
+    },
+    {
+      "english": "Are there bike racks on board?",
+      "thai": "มีที่จอดจักรยานบนรถไหมครับ",
+      "transliteration": "Mii thîi jòot jàk-krà-yaan bon rot mái khráp",
+      "category": "Public Transportation",
+      "generated_at": "2026-12-22T23:41:36.559611"
     }
   ],
-  "last_updated": "2026-12-22T01:14:02.402477"
+  "last_updated": "2026-12-22T23:41:36.559611"
 }

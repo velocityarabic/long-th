@@ -1379,7 +1379,39 @@
     {
       "category": "Public Transportation",
       "date": "2026-12-22"
+    },
+    {
+      "category": "Gratitude",
+      "date": "2026-12-23"
+    },
+    {
+      "category": "Celebrations & Parties",
+      "date": "2026-12-23"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2026-12-23"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-23"
+    },
+    {
+      "category": "Purpose",
+      "date": "2026-12-23"
+    },
+    {
+      "category": "Emergency & Health",
+      "date": "2026-12-23"
+    },
+    {
+      "category": "Wisdom",
+      "date": "2026-12-23"
+    },
+    {
+      "category": "Strength",
+      "date": "2026-12-23"
     }
   ],
-  "last_updated": "2026-12-22T23:41:36.583376"
+  "last_updated": "2026-12-23T23:41:10.749812"
 }

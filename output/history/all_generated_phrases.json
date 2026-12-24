@@ -34071,7 +34071,399 @@
       "transliteration": "chán roerm dâi mɛ́ mân jà du lɛ́ tháe",
       "category": "Strength",
       "generated_at": "2026-12-23T23:41:10.720815"
+    },
+    {
+      "english": "How do I get to there, please?",
+      "thai": "ขอถามหน่อยค่ะ จะไปที่นั่นยังไง",
+      "transliteration": "kho tham noi kha, ja pai thaa nan yang ngai",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "How long does it take on foot?",
+      "thai": "ใช้เวลาเดินประมาณกี่นาที",
+      "transliteration": "chai wela dern praman gii niatii",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "Which lane should I use to turn?",
+      "thai": "ผมต้องอยู่เลนไหนตอนเลี้ยว",
+      "transliteration": "phom tong yoo len nai dton liiao",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "Where can I make a U-turn?",
+      "thai": "แถวนี้กลับรถได้ตรงไหนครับ",
+      "transliteration": "aeo nai glap rot dai dtrong nai khrap",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "Is there a taxi stand nearby?",
+      "thai": "มีที่ขึ้นรถแท็กซี่แถวนี้ไหม",
+      "transliteration": "mi thi kheun rot thae k-sii aeow nii mai",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "Can you tell me the quickest route?",
+      "thai": "ช่วยบอกเส้นทางที่เร็วที่สุดหน่อยได้ไหม",
+      "transliteration": "chuai bɔɔk sen thaang thi reo thi sut noi dai mai",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "Do you know a shortcut around here?",
+      "thai": "แถวนี้มีทางลัดไหม",
+      "transliteration": "aeo nii mi thaang lat mai",
+      "category": "Asking for Directions",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "I love talking to you, honestly.",
+      "thai": "คุยกับเธอแล้วสบายใจมากเลยนะ จริงๆ",
+      "transliteration": "khuy kap thoe laew sabai jai maak loei na, jing jing",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "Can I meet you after work?",
+      "thai": "เลิกงานแล้วเจอกันได้ไหม",
+      "transliteration": "loek-ngaan laew jo gan dai mai",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "You make me feel chosen.",
+      "thai": "เธอทำให้รู้สึกว่าเราถูกเลือกนะ",
+      "transliteration": "thoe tam hai ruuek w-a rao thuuk lueak na",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "Let’s plan something simple, together.",
+      "thai": "ไปทำอะไรง่ายๆ กันเถอะ",
+      "transliteration": "pai tham arai ngai ngai gan thoe",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "Tell me what you want right now.",
+      "thai": "ตอนนี้เธออยากได้อะไร บอกฉันหน่อย",
+      "transliteration": "ton-ni thoe yàak dai arai, bok chan noy",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "I like your laugh, it’s contagious.",
+      "thai": "เสียงหัวเราะเธอน่ารักมากเลยนะ มันติดใจ",
+      "transliteration": "siang hua roek thoe naa-rak maak loei na, man tit jai",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "Do you want to cuddle a bit?",
+      "thai": "วันนี้กอดกันหน่อยได้ไหม",
+      "transliteration": "wan-ni kòt gan noi dai mai",
+      "category": "Dating & Romance",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "Meet me halfway, always.",
+      "thai": "เจอกันครึ่งทางนะ เสมอ",
+      "transliteration": "jee-gan khring-taang na, SEm-too",
+      "category": "Love",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "I want to protect your dreams.",
+      "thai": "ฉันอยากปกป้องความฝันของเธอ",
+      "transliteration": "chăn yàak bpók-bpɔ̂ng kwaam-fan kɔ̌ng thəə",
+      "category": "Love",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "Let’s laugh, even on tough days.",
+      "thai": "เราหัวเราะไปด้วยกัน แม้วันที่ยาก",
+      "transliteration": "rao hǔa-ráaw bpai dûai gan, Mâe wan-thîi yâak",
+      "category": "Love",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "Your effort inspires me, quietly.",
+      "thai": "ความพยายามของเธอทำให้ฉันฮึบ",
+      "transliteration": "khwaam pha-yaa-yaam kɔ̌ng thəə tham-hâi chăn hʉ́p",
+      "category": "Love",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "I’m yours, slowly and fully.",
+      "thai": "ฉันเป็นของเธอ ค่อยๆ และเต็มใจ",
+      "transliteration": "chăn bpen kɔ̌ng thəə, khûay khûay lae tem-jai",
+      "category": "Love",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "When we argue, I listen first.",
+      "thai": "เวลาทะเลาะ เราฟังกันก่อน",
+      "transliteration": "wee-laa thá-láo, rao fang gan gòon",
+      "category": "Love",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "You make silence feel warm.",
+      "thai": "ความเงียบกับเธออบอุ่น",
+      "transliteration": "khwaam ngîap gàp thəə àaw-bùn",
+      "category": "Love",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "Warm up longer before heavy sets",
+      "thai": "วอร์มอัพให้นานขึ้นก่อนเซ็ตหนัก",
+      "transliteration": "wORm aup hai naN kheun bOrn set nAK",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "Keep your core braced the whole time",
+      "thai": "เกร็งคอร์ไว้ทั้งเซสชัน",
+      "transliteration": "greeng kOR hai tháng ses chAn",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "Count reps, then control the tempo",
+      "thai": "นับจำนวนครั้ง แล้วคุมจังหวะให้ได้",
+      "transliteration": "nap jamnuan khrang lEo khum jàw wA hai dâi",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "Squeeze at the top, not just down",
+      "thai": "บีบให้สุดตอนบน ไม่ใช่แค่ลง",
+      "transliteration": "bEEp hai sut tOn bon mAichâi khâe long",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "Relax your jaw, breathe through effort",
+      "thai": "ผ่อนกราม แล้วหายใจไปกับความพยายาม",
+      "transliteration": "phàwn gRAm lEo hǎai jai pai gàp khwAm phà ya yaam",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "Do one more set, easy and clean",
+      "thai": "ทำอีกหนึ่งเซ็ต แบบง่ายและสะอาด",
+      "transliteration": "tam ìik nèung set bàep ngâai lA sa-AT",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "Finish strong, then walk it out",
+      "thai": "ปิดท้ายให้เข้ม แล้วค่อยเดินผ่อน",
+      "transliteration": "pìt thAAi hai khèm lEo khOI dœoen phà on",
+      "category": "Sports & Fitness",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "Soften your grip on the moment",
+      "thai": "ผ่อนแรงการยึดติดกับวินาทีนี้",
+      "transliteration": "Phnàwn --tìt kàp wí-naathii níi",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "Feel your feet press the ground",
+      "thai": "รับรู้แรงกดของฝ่าเท้าลงพื้น",
+      "transliteration": "Ráp rú -gòt khŏng fâa-thâo long ph",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "Notice the urge, then don’t act",
+      "thai": "สังเกตแรงอยาก แล้วค่อยเลือกทำ",
+      "transliteration": "Sǎng-gèet -yàak, lɛ́ɛo khôi lʉ̂ak tham",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "Let your breath lead, not your mind",
+      "thai": "ให้ลมหายใจนำหน้า ความคิดตามมา",
+      "transliteration": "Hâi lom-haai-jai nam-nâa kwaam-khít dtaam maa",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "Name it quietly, this feeling",
+      "thai": "บอกตัวเองเบาๆ ว่านี่คือความรู้สึก",
+      "transliteration": "Bòok dtaa-eng bǎo-bâo waa nîi khʉ̌ʉ khwaam-rú-sʉ̀uk",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "Relax your forehead, just a bit",
+      "thai": "คลายหน้าผากลงนิดหนึ่ง",
+      "transliteration": "Khlaai nâa-phàak long nít nʉ̀ng",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "Track one thought from start to fade",
+      "thai": "ตามความคิดหนึ่ง แล้วปล่อยให้จาง",
+      "transliteration": "Dtam khwaam-khít nʉ̀ng, lɛ́ɛw phL̀ɔ̀i hâi jaang",
+      "category": "Mindfulness",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "I make space for hard lessons.",
+      "thai": "ฉันเปิดพื้นที่ให้บทเรียนที่ยาก",
+      "transliteration": "chan BPID PHUuTHÎî hai BOTRIAN thîi yak",
+      "category": "Growth",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "I slow down to grow steady.",
+      "thai": "ฉันชะลอเพื่อเติบโตอย่างมั่นคง",
+      "transliteration": "chan CHALOO peuâa TIIPTÔO yâang mankong",
+      "category": "Growth",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "New habits start with one honest try.",
+      "thai": "นิสัยใหม่เริ่มจากการลองจริงๆสักครั้ง",
+      "transliteration": "ní-sai mai rêrm jaak gaan long jing jing sák khrang",
+      "category": "Growth",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "I learn, then do it differently.",
+      "thai": "ฉันเรียนรู้แล้วทำต่างออกไป",
+      "transliteration": "chan rîianruu láew tam tâang àawk pai",
+      "category": "Growth",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "I ask, listen, and act on patterns.",
+      "thai": "ฉันถาม ฟัง แล้วทำตามแพตเทิร์นที่เห็น",
+      "transliteration": "chan THAAM fang láew tham tâam pàe tten thîi hen",
+      "category": "Growth",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "I turn doubt into a next step.",
+      "thai": "ฉันเปลี่ยนความลังเลให้เป็นก้าวถัดไป",
+      "transliteration": "chan plìian khwaam lang-lae hai bpen gâao thát pai",
+      "category": "Growth",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "I practice even when motivation is low.",
+      "thai": "ฉันฝึกต่อไป แม้แรงใจจะน้อย",
+      "transliteration": "chan FUEK tôo pai mâae raeng jai jà nôy",
+      "category": "Growth",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "You always have time for me.",
+      "thai": "เธอมีเวลาให้ฉันเสมอเลย",
+      "transliteration": "thoe mii wela hai chan samoe loei",
+      "category": "Friendship",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "Thanks for standing with me.",
+      "thai": "ขอบคุณที่ยืนเคียงข้างฉัน",
+      "transliteration": "khob khun thi yuen khiang khang chan",
+      "category": "Friendship",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "We talk, then I feel brave.",
+      "thai": "คุยกับเธอแล้วฉันกล้าขึ้นนะ",
+      "transliteration": "khuai kap thoe laeo chan klâa khuen ná",
+      "category": "Friendship",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "You get me, even when I'm quiet.",
+      "thai": "เธอเข้าใจฉัน ถึงตอนที่ฉันเงียบ",
+      "transliteration": "thoe khâo chai chan thueng ton thi chan ngâiap",
+      "category": "Friendship",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "I love our simple check-ins.",
+      "thai": "ฉันชอบเช็กอินกันแบบง่ายๆ",
+      "transliteration": "chan châ̂op chek-in kan baep ngâai ngâai",
+      "category": "Friendship",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "Your honesty helps me grow.",
+      "thai": "ความจริงใจของเธอช่วยให้ฉันเติบโต",
+      "transliteration": "khwaam jingjai khǒng thoe chuay hai chan toeptô",
+      "category": "Friendship",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "I appreciate your steady presence.",
+      "thai": "ฉันซาบซึ้งที่เธออยู่ข้างกันเรื่อยๆ",
+      "transliteration": "chan sáap sǔeng thi thoe yuu khâang gan reûay reûay",
+      "category": "Friendship",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "Match your pace to your body",
+      "thai": "ปรับจังหวะให้พอดีกับร่างกาย",
+      "transliteration": "bòr-ráp jaw-ching hâi bɔ̀ɔ-di-gàp ráang-gàai",
+      "category": "Balance",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "Keep your focus soft, not tight",
+      "thai": "คุมโฟกัสให้นุ่มๆ ไม่ตึงจนเกินไป",
+      "transliteration": "khum fó-kats hâi nûm nûm mâi dteung jon gern bpai",
+      "category": "Balance",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "Between meetings, reset your posture",
+      "thai": "ระหว่างประชุม ลองปรับท่ากายให้สบาย",
+      "transliteration": "rá-wàang bprà-chum long bprà-bàt thâa gaai hâi sa-bai",
+      "category": "Balance",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "End tasks before you feel drained",
+      "thai": "เลิกงานก่อนจะหมดแรง",
+      "transliteration": "lʉ̂ek-ngaan gòn jà môht raeng",
+      "category": "Balance",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "Let good enough be enough",
+      "thai": "ทำให้พอดีๆ ก็พอแล้ว",
+      "transliteration": "tam hâi bpɔɔ-di dii gôr bɔɔ lɛ́ɛo",
+      "category": "Balance",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "Balance screens with real daylight",
+      "thai": "สลับจอกับแสงธรรมชาติให้บ้าง",
+      "transliteration": "sà-láp jòr-gàp sǎeng tham-ma-châat hâi bâang",
+      "category": "Balance",
+      "generated_at": "2026-12-24T23:23:10.265335"
+    },
+    {
+      "english": "Take one small walk for balance",
+      "thai": "ออกเดินเบาๆ สักนิดให้สมดุล",
+      "transliteration": "ʔɔ̀ɔk dœ̄n bào bâo sàk nit hâi sǒm-dun",
+      "category": "Balance",
+      "generated_at": "2026-12-24T23:23:10.265335"
     }
   ],
-  "last_updated": "2026-12-23T23:41:10.720815"
+  "last_updated": "2026-12-24T23:23:10.265335"
 }

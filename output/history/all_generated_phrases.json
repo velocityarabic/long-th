@@ -34855,7 +34855,399 @@
       "transliteration": "chan khum-wel-aa mâi dâi, dtàe chan lʉ̂ak thâa-thii dâi",
       "category": "Patience",
       "generated_at": "2026-12-25T23:19:20.035390"
+    },
+    {
+      "english": "How do people make merit here?",
+      "thai": "ที่นี่เขาทำบุญกันอย่างไรคะ",
+      "transliteration": "thîi-níi khao tham boon gan yàang rai kha",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "What should I say at the temple?",
+      "thai": "ฉันควรพูดอะไรกับพระที่วัดดีคะ",
+      "transliteration": "chăn khuan phûut à-rai gàp phrá thîi wát dii kha",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "Do I need to remove my shoes?",
+      "thai": "ต้องถอดรองเท้าไหมคะก่อนเข้าบริเวณนี้",
+      "transliteration": "tông thòt rɔng-thâo mái kha gàwn khâo bprì-wen níi",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "Where can I put my folded umbrella?",
+      "thai": "ฉันพับร่มแล้ววางตรงไหนได้บ้างคะ",
+      "transliteration": "chăn phàp rôm lɛ́ew w dtòng-năai dâai bâang kha",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "Is it okay to light incense myself?",
+      "thai": "ฉันจุดธูปเองได้ไหมคะ",
+      "transliteration": "chăn joot thùup eng dâai mái kha",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "How long does the blessing take?",
+      "thai": "พิธีนี้ใช้เวลาประมาณเท่าไหร่คะ",
+      "transliteration": "phí-thii níi chái wé-laa prà-maan thao-rai kha",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "Should I wait for the cue?",
+      "thai": "ฉันรอจังหวะคนอื่นก่อนจะทำตามไหมคะ",
+      "transliteration": "chăn rɔɔ jàng-wà khonʉ̀ʉ̀n gàwn jà tham dtaam mái kha",
+      "category": "Cultural Traditions",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "What pastries are sweet and light?",
+      "thai": "ขนมอะไรหวานน้อยแต่เบาๆ บ้างคะ",
+      "transliteration": "Kha-nom a-rai waan-noi dtae bao bao bang kha",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "Do you have a savory tart today?",
+      "thai": "วันนี้มีทาร์ตรสเค็มไหมคะ",
+      "transliteration": "Wan-nii mii tart rot kem mai kha",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "Is there a fruit tart option?",
+      "thai": "มีทาร์ตผลไม้ให้เลือกไหมคะ",
+      "transliteration": "Mii tart phol-mai hai lueak mai kha",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "Can I get a cinnamon swirl?",
+      "thai": "ขอโรลอบซินนามอนหน่อยได้ไหมคะ",
+      "transliteration": "Kho ro-l op sin-naa-monn noi dai mai kha",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "Any pastry with nuts, please?",
+      "thai": "มีขนมที่มีถั่วไหมคะ",
+      "transliteration": "Mii kha-nom thii mii thua mai kha",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "What’s your best iced latte today?",
+      "thai": "ลาเต้เย็นตัวไหนอร่อยสุดวันนี้คะ",
+      "transliteration": "La-tee yen tua nai a-roi soot wan-nii kha",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "Can I try a cold brew?",
+      "thai": "ขอลองคอลด์บริวได้ไหมคะ",
+      "transliteration": "Kho long khold briu dai mai kha",
+      "category": "Coffee Shop & Bakery",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "Pick one habit, protect it daily",
+      "thai": "เลือกนิสัยหนึ่งอย่าง แล้วปกป้องมันทุกวัน",
+      "transliteration": "lueak ni-sai nʉ̀ng yàang, lɛ́ɛw pók-kɔ̂ɔng man túuk wan",
+      "category": "Success",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "Celebrate progress, even on slow days",
+      "thai": "ฉลองความก้าวหน้า แม้วันที่มันช้า",
+      "transliteration": "chà-lɔ́ɔng kwaam-kaa-w-nâa mâe wan thîi man cháa",
+      "category": "Success",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "Turn discipline into a friendly routine",
+      "thai": "ทำวินัยให้เป็นรูทีนที่เป็นมิตร",
+      "transliteration": "tam wi-nai hâi bpen ruut-tiin thîi bpen mit",
+      "category": "Success",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "Handle one problem before it grows",
+      "thai": "จัดการปัญหาหนึ่งอย่างก่อน มันจะได้ไม่โต",
+      "transliteration": "jàt-gaan pan-hǎa nʉ̀ng yàang kòn, man cà dâi mâi dtóo",
+      "category": "Success",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "Say no to distractions, gently",
+      "thai": "ปฏิเสธสิ่งรบกวนอย่างนุ่มนวล",
+      "transliteration": "bàt-jí-sèt sìng róp-kwuan yàang nûm-nuan",
+      "category": "Success",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "Be consistent, not intense",
+      "thai": "สม่ำเสมอดีกว่า แค่ทำหนักๆ",
+      "transliteration": "sàm-mâo-sǝm dii gwàa, khâe tham nàk nak",
+      "category": "Success",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "Make the next call, then relax",
+      "thai": "โทรไปนัดเลย แล้วค่อยสบายใจ",
+      "transliteration": "thoo-roo pai nát loei, lɛ́ɛw khɔ̂ɔi sà-baai-jai",
+      "category": "Success",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "I choose ease, not pressure.",
+      "thai": "ฉันเลือกความง่าย ไม่ใช่ความกดดัน",
+      "transliteration": "chan LUEAK khwaam NGAAI, mai CHAI khwaam KOT-dan",
+      "category": "Happiness",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "I celebrate effort, not perfection.",
+      "thai": "ฉันชื่นชมความพยายาม ไม่ต้องสมบูรณ์แบบ",
+      "transliteration": "chan chuen-chom khwaam phayaa-yaam, mai tong so-mbuun-baaEP",
+      "category": "Happiness",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "I let my mind rest between tasks.",
+      "thai": "ฉันปล่อยให้ใจได้พัก ระหว่างงาน",
+      "transliteration": "chan plO hai jai dâi phak, rawang NGaan",
+      "category": "Happiness",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "I notice my breath, then smile.",
+      "thai": "ฉันสังเกตลมหายใจ แล้วก็ยิ้ม",
+      "transliteration": "chan sang-kə̀ət lom-haa-yai-jai, lâeo kòe yím",
+      "category": "Happiness",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "Small laughter counts for happiness.",
+      "thai": "เสียงหัวเราะเล็กๆ ก็มีความสุขได้",
+      "transliteration": "sǐang hua-ráw lék lek, gɔ́o mee khwaam-suk dâi",
+      "category": "Happiness",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "I put on something comfortable now.",
+      "thai": "ฉันใส่เสื้อผ้าที่สบายๆ ตอนนี้",
+      "transliteration": "chan sài sʉ́a-phâa thîi sa-baai sa-baai tɔɔn-níi",
+      "category": "Happiness",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "I drink slowly, savoring every sip.",
+      "thai": "ฉันดื่มช้าๆ ค่อยๆ ลิ้มรสทุกคำ",
+      "transliteration": "chan dʉ̀m cháa cháa, khɔ̀i khɔ̀i lím rot thúk kham",
+      "category": "Happiness",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "Can you call me back?",
+      "thai": "โทรกลับได้ไหม",
+      "transliteration": "thooR-lap dâi mái",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "What number should I call?",
+      "thai": "เบอร์ไหนที่โทรได้",
+      "transliteration": "bœoR năi thîi thooR dâi",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "Please text me your address.",
+      "thai": "ช่วยส่งที่อยู่ทางข้อความให้หน่อย",
+      "transliteration": "chûay sòng thîi-yùu thaaang khôo-khwâm hâi nʉ̀ay",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "Are you free to talk now?",
+      "thai": "ตอนนี้ว่างคุยไหม",
+      "transliteration": "dtaawn-níi wâang kui mái",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "I can talk for five minutes.",
+      "thai": "คุยได้แค่ห้านาที",
+      "transliteration": "kui dâi khâe hâa-naa-dtêe",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "I’ll wait, call whenever.",
+      "thai": "รออยู่นะ โทรเมื่อไหร่ก็ได้",
+      "transliteration": "rɔɔ yùu ná, thooR mʉ̂a-rai gô dâi",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "Can you put me on speaker?",
+      "thai": "ช่วยเปิดลำโพงได้ไหม",
+      "transliteration": "chûay bpòort lam-phōng dâi mái",
+      "category": "Phone Calls & Messages",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "Can I withdraw with my passbook?",
+      "thai": "ฉันเบิกเงินสดด้วยสมุดบัญชีได้ไหมคะ",
+      "transliteration": "Chan biik ngoen sod duay samut banchee dai mai kha",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "What exchange rates do you use today?",
+      "thai": "วันนี้ใช้อัตราแลกเปลี่ยนเท่าไหร่คะ",
+      "transliteration": "Wan nee chai attraa laek plii an thao rai kha",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "Do you buy travelers cheques?",
+      "thai": "ที่นี่รับซื้อเช็คเดินทางไหมคะ",
+      "transliteration": "Thii nîi ráp seuk dern thaang mai kha",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "Can I get a bank statement now?",
+      "thai": "ขอใบแจ้งยอดบัญชีได้ไหมคะตอนนี้",
+      "transliteration": "Kho bai jaeng-yod banchee dai mai kha ton nee",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "Where is the cash machine deposit slot?",
+      "thai": "ช่องฝากเงินของตู้เอทีเอ็มอยู่ตรงไหนคะ",
+      "transliteration": "Chong faak ngoen khong too ee tee eem yoo trong nai kha",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "My cash withdrawal was canceled, why?",
+      "thai": "ถอนเงินไม่สำเร็จค่ะ มันเกิดจากอะไร",
+      "transliteration": "Thonn ngoen mai samret kha Man gìert jaak a rai",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "How can I change my PIN?",
+      "thai": "ฉันเปลี่ยนรหัสบัตรได้อย่างไรคะ",
+      "transliteration": "Chan plîian rát-phat dai yàang rai kha",
+      "category": "Banking & Money",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "I forgive myself, then move forward.",
+      "thai": "ฉันให้อภัยตัวเอง แล้วก้าวต่อไป",
+      "transliteration": "chan ai-pal tu-eng, laew gao dtoh bpai",
+      "category": "Positive Life",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "I choose calm over control, today.",
+      "thai": "ฉันเลือกความสงบกว่าการคุมทุกอย่างวันนี้",
+      "transliteration": "chan lueak khwaam-songb kwae gaan khum tuk yang wan-ni",
+      "category": "Positive Life",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "I turn comparison into kinder focus.",
+      "thai": "ฉันเปลี่ยนการเทียบตัวเองให้เป็นโฟกัสที่เมตตา",
+      "transliteration": "chan bplian gaan thiap tua-eng hai bpen fo-kus thi met-ta",
+      "category": "Positive Life",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "I name my feelings, without judgment.",
+      "thai": "ฉันบอกชื่อความรู้สึกของตัวเอง โดยไม่ตัดสิน",
+      "transliteration": "chan bok chue khwaam-ru-suek khong tua-eng, doai mai dtat-sin",
+      "category": "Positive Life",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "I do one thing that matters.",
+      "thai": "ฉันทำหนึ่งอย่างที่สำคัญจริงๆ",
+      "transliteration": "chan tam nueng yang thi sa-khan jing jing",
+      "category": "Positive Life",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "I notice progress in small moments.",
+      "thai": "ฉันสังเกตความก้าวหน้าในช่วงเวลาสั้นๆ",
+      "transliteration": "chan sang-geht khwaam gao-naa nai chuang welaa san san",
+      "category": "Positive Life",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "I set my boundaries, then relax.",
+      "thai": "ฉันตั้งขอบเขต แล้วค่อยผ่อนคลาย",
+      "transliteration": "chan dtang khop-khet, laew khroi phon-khlaai",
+      "category": "Positive Life",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "Begin messy, finish stronger.",
+      "thai": "เริ่มแบบเลอะเทอะ แล้วจบให้แข็งแรงขึ้น",
+      "transliteration": "REIM baep LƏA-thə̀, lɛ́w jop hâi KHƐ́ng-ræng khʉ̂n",
+      "category": "Motivation",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "Tell fear, you go anyway.",
+      "thai": "บอกความกลัวเลยว่า เดินต่อไปก่อน",
+      "transliteration": "bɔ̀k KHwaam-klua loei wâa deən-tɔ̀e bpǔə n kɔ̌ɔn",
+      "category": "Motivation",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "Your future needs your current effort.",
+      "thai": "อนาคตของคุณต้องการความพยายามตอนนี้",
+      "transliteration": "a-ná-khot khɔ̌ɔng khun tɔ̂ng-kaan kwaam-phayaay-aam dɔɔn-ní",
+      "category": "Motivation",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "Get moving, then learn by doing.",
+      "thai": "ขยับก่อน แล้วค่อยเรียนรู้จากการลงมือ",
+      "transliteration": "KHAYÀp kɔ̀ɔn, lɛ́w kɔ̀i RIAN-rúu jàak gaan LONG-mʉʉ",
+      "category": "Motivation",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "I can restart, no guilt.",
+      "thai": "เริ่มใหม่ได้เสมอ ไม่ต้องรู้สึกผิด",
+      "transliteration": "REIM-mài dâi sǝ-mə̌ə, mâi tɔ̂ng rúu-sʉ̀k pìt",
+      "category": "Motivation",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "Make it easy to start today.",
+      "thai": "ทำให้เริ่มง่ายขึ้นสำหรับวันนี้",
+      "transliteration": "tham hâi REIM gâi khʉ̂n sǎm-ràp wan-ní",
+      "category": "Motivation",
+      "generated_at": "2026-12-26T22:39:26.329558"
+    },
+    {
+      "english": "Don’t wait for perfect timing.",
+      "thai": "อย่ารอจังหวะที่สมบูรณ์",
+      "transliteration": "yàa rɔ̌ɔ jà-ngwà thîi sǒm-buun",
+      "category": "Motivation",
+      "generated_at": "2026-12-26T22:39:26.329558"
     }
   ],
-  "last_updated": "2026-12-25T23:19:20.035390"
+  "last_updated": "2026-12-26T22:39:26.329558"
 }

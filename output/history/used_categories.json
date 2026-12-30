@@ -1571,7 +1571,39 @@
     {
       "category": "Weather & Small Talk",
       "date": "2026-12-29"
+    },
+    {
+      "category": "Courage",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "Inner Peace",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "Purpose",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "Family & Home",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "Celebrations & Parties",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "Gratitude",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "Common Native Slang",
+      "date": "2026-12-30"
+    },
+    {
+      "category": "Emergency & Health",
+      "date": "2026-12-30"
     }
   ],
-  "last_updated": "2026-12-29T02:11:20.115855"
+  "last_updated": "2026-12-30T00:08:32.191928"
 }

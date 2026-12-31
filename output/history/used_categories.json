@@ -1603,7 +1603,39 @@
     {
       "category": "Emergency & Health",
       "date": "2026-12-30"
+    },
+    {
+      "category": "Strength",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Wisdom",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Friendship",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Dating & Romance",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Asking for Directions",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Love",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Balance",
+      "date": "2026-12-31"
+    },
+    {
+      "category": "Sports & Fitness",
+      "date": "2026-12-31"
     }
   ],
-  "last_updated": "2026-12-30T00:08:32.191928"
+  "last_updated": "2026-12-31T00:20:41.388833"
 }
